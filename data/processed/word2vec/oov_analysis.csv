@@ -1,0 +1,9 @@
+model,total_tokens,oov_tokens,oov_rate
+cbow_dim50_window3,19376,0,0.0
+cbow_dim50_window5,19376,0,0.0
+cbow_dim100_window3,19376,0,0.0
+cbow_dim100_window5,19376,0,0.0
+skipgram_dim50_window3,19376,0,0.0
+skipgram_dim50_window5,19376,0,0.0
+skipgram_dim100_window3,19376,0,0.0
+skipgram_dim100_window5,19376,0,0.0

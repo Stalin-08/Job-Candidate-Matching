@@ -1,0 +1,24 @@
+{
+    "model": "Word2Vec + TF-IDF Feed Forward Neural Network",
+    "evaluation": "Held-out test set",
+    "random_seed": 42,
+    "test_records": 540,
+    "input_features": 9260,
+    "word2vec_dimensions": 50,
+    "hidden_size": 128,
+    "dropout": 0.2,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "macro_f1": 1.0,
+    "confusion_matrix": [
+        [
+            450,
+            0
+        ],
+        [
+            0,
+            90
+        ]
+    ]
+}

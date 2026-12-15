@@ -1,0 +1,3 @@
+representation,accuracy,precision_macro,recall_macro,macro_f1,best_epoch,best_validation_loss,training_time_seconds
+TF-IDF,1.0,1.0,1.0,1.0,100,0.002926223911345005,1.5580933094024658
+Word2Vec,1.0,1.0,1.0,1.0,100,0.003934582695364952,1.3455042839050293

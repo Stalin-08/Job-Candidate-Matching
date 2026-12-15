@@ -1,0 +1,6 @@
+{
+    "skill_weight": 0.2,
+    "tfidf_weight": 0.8,
+    "decision_threshold": 0.1418,
+    "selection_metric": "validation average precision"
+}

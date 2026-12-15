@@ -1,0 +1,31 @@
+{
+    "model": "Word2Vec + TF-IDF Feed Forward Neural Network",
+    "random_seed": 42,
+    "input_features": 9260,
+    "word2vec_dimensions": 50,
+    "word2vec_model": "c4_skipgram_50_window3.model",
+    "hidden_size": 128,
+    "dropout": 0.2,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0.0001,
+    "max_epochs": 100,
+    "best_epoch": 49,
+    "patience": 12,
+    "training_time_seconds": 61.9108350276947,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "macro_f1": 1.0,
+    "best_validation_loss": 0.0025638628285378218,
+    "confusion_matrix": [
+        [
+            450,
+            0
+        ],
+        [
+            0,
+            90
+        ]
+    ]
+}

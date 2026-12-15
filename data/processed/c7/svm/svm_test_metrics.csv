@@ -1,0 +1,3 @@
+representation,split,accuracy,precision_macro,recall_macro,macro_f1,training_time_seconds
+TF-IDF,test,1.0,1.0,1.0,1.0,0.4507162570953369
+Word2Vec,test,1.0,1.0,1.0,1.0,0.13183951377868652

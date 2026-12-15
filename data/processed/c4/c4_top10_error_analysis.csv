@@ -1,0 +1,38 @@
+job_id,candidate_id,candidate_family,rank,word2vec_score,skill_score,hybrid_score,relevance_label,analysis
+JOB_001,CAND_0087,Data Science,1,0.8416693806648254,1.0,0.8733355045318605,1,Correct ranking: relevant candidate appears in top 10.
+JOB_001,CAND_0089,Data Science,2,0.8606500029563904,0.875,0.8635200023651124,1,Correct ranking: relevant candidate appears in top 10.
+JOB_001,CAND_0082,Data Science,3,0.8425763249397278,0.875,0.8490610599517823,1,Correct ranking: relevant candidate appears in top 10.
+JOB_001,CAND_0077,Data Science,4,0.8567371964454651,0.75,0.8353897571563721,1,Correct ranking: relevant candidate appears in top 10.
+JOB_001,CAND_0056,Data Science,5,0.8535336852073669,0.75,0.8328269481658936,1,Correct ranking: relevant candidate appears in top 10.
+JOB_001,CAND_0034,Data Science,6,0.8528162240982056,0.75,0.8322529792785646,1,Correct ranking: relevant candidate appears in top 10.
+JOB_001,CAND_0091,Data Science,7,0.8613981604576111,0.625,0.8141185283660889,1,Correct ranking: relevant candidate appears in top 10.
+JOB_001,CAND_0083,Data Science,8,0.8492415547370911,0.625,0.8043932437896729,1,Correct ranking: relevant candidate appears in top 10.
+JOB_001,CAND_0016,Data Science,9,0.8694383502006531,0.5,0.7955506801605224,1,Correct ranking: relevant candidate appears in top 10.
+JOB_001,CAND_0012,Data Science,10,0.7713434100151062,0.875,0.792074728012085,1,Correct ranking: relevant candidate appears in top 10.
+JOB_001,CAND_0040,Data Science,11,0.855012834072113,0.5,0.7840102672576904,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_001,CAND_0023,Data Science,12,0.7863430976867676,0.75,0.7790744781494141,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_001,CAND_0080,Data Science,13,0.7786467671394348,0.75,0.7729174137115479,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_001,CAND_0025,Data Science,15,0.7712543606758118,0.625,0.7420034885406495,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_001,CAND_0031,Data Science,16,0.8609411716461182,0.25,0.7387529373168946,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_001,CAND_0030,Data Science,17,0.7650531530380249,0.625,0.73704252243042,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_001,CAND_0076,Data Science,19,0.7627955675125122,0.625,0.7352364540100098,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_001,CAND_0071,Data Science,27,0.7675864100456238,0.5,0.714069128036499,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_001,CAND_0073,Data Science,30,0.76495361328125,0.5,0.7119628906250001,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_001,CAND_0090,Data Science,31,0.7606476545333862,0.5,0.708518123626709,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_002,CAND_0110,Data Engineering,1,0.8438586592674255,0.9,0.8550869274139405,1,Correct ranking: relevant candidate appears in top 10.
+JOB_002,CAND_0183,Data Engineering,2,0.8523458242416382,0.8,0.8418766593933106,1,Correct ranking: relevant candidate appears in top 10.
+JOB_002,CAND_0159,Data Engineering,3,0.8592628240585327,0.7,0.8274102592468262,1,Correct ranking: relevant candidate appears in top 10.
+JOB_002,CAND_0185,Data Engineering,4,0.8531316518783569,0.6,0.8025053215026856,1,Correct ranking: relevant candidate appears in top 10.
+JOB_002,CAND_0111,Data Engineering,5,0.8573776483535767,0.5,0.7859021186828613,1,Correct ranking: relevant candidate appears in top 10.
+JOB_002,CAND_0154,Data Engineering,6,0.8561407923698425,0.5,0.7849126338958741,1,Correct ranking: relevant candidate appears in top 10.
+JOB_002,CAND_0118,Data Engineering,7,0.8507034182548523,0.5,0.7805627346038818,1,Correct ranking: relevant candidate appears in top 10.
+JOB_002,CAND_0146,Data Engineering,8,0.7717729806900024,0.8,0.7774183845520021,1,Correct ranking: relevant candidate appears in top 10.
+JOB_002,CAND_0182,Data Engineering,9,0.7708761692047119,0.8,0.7767009353637696,1,Correct ranking: relevant candidate appears in top 10.
+JOB_002,CAND_0133,Data Engineering,10,0.8604946136474609,0.4,0.7683956909179688,1,Correct ranking: relevant candidate appears in top 10.
+JOB_002,CAND_0164,Data Engineering,11,0.7827652096748352,0.7,0.7662121677398682,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_002,CAND_0178,Data Engineering,12,0.8574336171150208,0.4,0.7659468936920166,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_002,CAND_0132,Data Engineering,13,0.7713248133659363,0.7,0.7570598506927491,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_002,CAND_0136,Data Engineering,14,0.7590388655662537,0.7,0.747231092453003,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_002,CAND_0149,Data Engineering,16,0.774121105670929,0.6,0.7392968845367432,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_002,CAND_0119,Data Engineering,23,0.7700093388557434,0.5,0.7160074710845947,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.
+JOB_002,CAND_0189,Data Engineering,24,0.766656756401062,0.5,0.7133254051208496,1,False negative at top 10: relevant candidate was ranked below the shortlist cutoff.

@@ -1,0 +1,17 @@
+{
+    "total_records": 400,
+    "unique_feedback": 400,
+    "duplicate_feedback": 0,
+    "vocabulary_size": 200,
+    "random_seed": 42,
+    "split_strategy": "Stratified 70/15/15",
+    "train_records": 280,
+    "validation_records": 60,
+    "test_records": 60,
+    "class_distribution": {
+        "negative": 140,
+        "neutral": 135,
+        "positive": 125
+    },
+    "average_words": 15.925
+}

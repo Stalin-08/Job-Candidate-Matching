@@ -1,0 +1,3 @@
+regularization,loss,nonzero_weights,zero_weights
+L1,Squared hinge,81,8978
+L2,Squared hinge,4445,4614

@@ -1,0 +1,401 @@
+feedback_id,feedback_text,sentiment,sentiment_label
+FB_0001,I was pleased that I understood every stage of the process which made the experience enjoyable.,positive,2
+FB_0002,The hiring team included a technical interview without any confirmed outcome.,neutral,1
+FB_0003,I felt welcomed when the company communicated its expectations clearly which made the experience enjoyable.,positive,2
+FB_0004,I had a poor experience when the interview was cancelled without notice which made the experience disappointing.,negative,0
+FB_0005,I had a poor experience when the company repeatedly changed the schedule which wasted my time.,negative,0
+FB_0006,My experience was positive because the team provided helpful guidance and the process felt transparent.,positive,2
+FB_0007,The hiring team involves an online assessment and the next step is pending.,neutral,1
+FB_0008,I would recommend the process because the company provided timely updates which showed professionalism.,positive,2
+FB_0009,My experience was frustrating because the recruiter communicated very poorly which made the process stressful.,negative,0
+FB_0010,My experience was frustrating because the hiring team failed to explain its decision which made the experience disappointing.,negative,0
+FB_0011,I appreciated that the recruiter answered all my questions clearly and I felt respected as an applicant.,positive,2
+FB_0012,Unfortunately I was left waiting without an explanation which made the process stressful.,negative,0
+FB_0013,The interview process shared the expected recruitment timeline based on the current application status.,neutral,1
+FB_0014,I appreciated that the interviewers were friendly and professional and the process felt transparent.,positive,2
+FB_0015,The recruitment process was difficult because the hiring team failed to explain its decision so I would not recommend the process.,negative,0
+FB_0016,I had a poor experience when I could not get clarification about the position and this affected my confidence in the company.,negative,0
+FB_0017,I felt ignored after the hiring team failed to explain its decision and the experience felt unprofessional.,negative,0
+FB_0018,I was pleased that the team provided helpful guidance and the process felt transparent.,positive,2
+FB_0019,The interview process asked about my previous experience and I will wait for an update.,neutral,1
+FB_0020,I would recommend the process because the company communicated its expectations clearly and I would gladly apply again.,positive,2
+FB_0021,Unfortunately the interviewers appeared unprepared and the experience felt unprofessional.,negative,0
+FB_0022,As part of the recruitment process under review by the recruitment team based on the current application status.,neutral,1
+FB_0023,Unfortunately the company did not respect the agreed timeline which wasted my time.,negative,0
+FB_0024,The hiring experience suffered because my follow-up messages went unanswered which made the process stressful.,negative,0
+FB_0025,The recruitment process was difficult because the recruiter never answered my questions and I expected better communication.,negative,0
+FB_0026,At this stage included a technical interview as communicated by the recruiter.,neutral,1
+FB_0027,I felt welcomed when the recruiter responded quickly to my messages and I felt respected as an applicant.,positive,2
+FB_0028,I had a poor experience when the hiring team failed to explain its decision so I would not recommend the process.,negative,0
+FB_0029,I had a poor experience when the recruiter never answered my questions which wasted my time.,negative,0
+FB_0030,I had a poor experience when the company did not respect the agreed timeline so I would not recommend the process.,negative,0
+FB_0031,As part of the recruitment process waiting for a response after the interview and I am waiting for further information.,neutral,1
+FB_0032,I recently confirmed receipt of my application and the next step is pending.,neutral,1
+FB_0033,I recently requested additional documents from me without any confirmed outcome.,neutral,1
+FB_0034,I felt ignored after the application process lacked transparency which wasted my time.,negative,0
+FB_0035,My experience was positive because the recruiter respected my time which showed professionalism.,positive,2
+FB_0036,As part of the recruitment process included a technical interview as communicated by the recruiter.,neutral,1
+FB_0037,The interview was enjoyable because the interviewers showed genuine interest which made the experience enjoyable.,positive,2
+FB_0038,I am still requested additional documents from me according to the information I received.,neutral,1
+FB_0039,I felt welcomed when the interview was well organized and the process felt transparent.,positive,2
+FB_0040,The recruiter informed me that is waiting for feedback from the interviewer based on the current application status.,neutral,1
+FB_0041,I felt ignored after the company did not respect the agreed timeline and I expected better communication.,negative,0
+FB_0042,The hiring experience suffered because my follow-up messages went unanswered and the experience felt unprofessional.,negative,0
+FB_0043,I would recommend the process because the recruiter answered all my questions clearly and I would gladly apply again.,positive,2
+FB_0044,I had a poor experience when my application received no useful feedback and this affected my confidence in the company.,negative,0
+FB_0045,My experience was positive because the company provided timely updates which made the experience enjoyable.,positive,2
+FB_0046,I was disappointed because the hiring team failed to explain its decision and the experience felt unprofessional.,negative,0
+FB_0047,The hiring team did well because I received constructive feedback which made the experience enjoyable.,positive,2
+FB_0048,I recently included a technical interview with no final decision available yet.,neutral,1
+FB_0049,I was disappointed because I could not get clarification about the position so I would not recommend the process.,negative,0
+FB_0050,The hiring team did well because the recruiter respected my time and I felt respected as an applicant.,positive,2
+FB_0051,I am still scheduled an initial screening call according to the information I received.,neutral,1
+FB_0052,The recruiter informed me that confirmed receipt of my application with no final decision available yet.,neutral,1
+FB_0053,The recruitment process was difficult because I could not get clarification about the position which made the process stressful.,negative,0
+FB_0054,The recruitment process was difficult because the interview was cancelled without notice which made the experience disappointing.,negative,0
+FB_0055,My experience was frustrating because the hiring team failed to explain its decision and this affected my confidence in the company.,negative,0
+FB_0056,The recruiter impressed me when the company provided timely updates and I felt confident throughout the process.,positive,2
+FB_0057,I had a poor experience when the application process lacked transparency and this affected my confidence in the company.,negative,0
+FB_0058,My experience was frustrating because the company repeatedly changed the schedule and I could not understand the next steps.,negative,0
+FB_0059,I felt ignored after the company repeatedly changed the schedule and the experience felt unprofessional.,negative,0
+FB_0060,I recently shared the expected recruitment timeline and the next step is pending.,neutral,1
+FB_0061,My experience was positive because the interviewers showed genuine interest so I have a positive impression of the company.,positive,2
+FB_0062,I am still has not announced a final decision and I will wait for an update.,neutral,1
+FB_0063,Unfortunately the company repeatedly changed the schedule which wasted my time.,negative,0
+FB_0064,The interview process requires further review of my CV according to the information I received.,neutral,1
+FB_0065,Unfortunately my follow-up messages went unanswered and this affected my confidence in the company.,negative,0
+FB_0066,As part of the recruitment process has not announced a final decision and the next step is pending.,neutral,1
+FB_0067,The recruitment process was difficult because I was left waiting without an explanation and I expected better communication.,negative,0
+FB_0068,I had a poor experience when I was left waiting without an explanation which made the process stressful.,negative,0
+FB_0069,I am still asked about my previous experience without any confirmed outcome.,neutral,1
+FB_0070,My experience was frustrating because the interviewers appeared unprepared so I would not recommend the process.,negative,0
+FB_0071,The hiring experience suffered because the recruiter never answered my questions which made the process stressful.,negative,0
+FB_0072,The interview process requested additional documents from me and the next step is pending.,neutral,1
+FB_0073,The hiring team confirmed receipt of my application and I am waiting for further information.,neutral,1
+FB_0074,The recruiter impressed me when I received constructive feedback and I would gladly apply again.,positive,2
+FB_0075,I appreciated that the recruiter answered all my questions clearly so I have a positive impression of the company.,positive,2
+FB_0076,The recruiter impressed me when the recruiter respected my time and I felt respected as an applicant.,positive,2
+FB_0077,Unfortunately the company did not respect the agreed timeline and I could not understand the next steps.,negative,0
+FB_0078,I recently requires further review of my CV and I am waiting for further information.,neutral,1
+FB_0079,I recently has moved to the next interview stage without any confirmed outcome.,neutral,1
+FB_0080,I am still confirmed receipt of my application and I will wait for an update.,neutral,1
+FB_0081,My experience was positive because the company communicated its expectations clearly so I have a positive impression of the company.,positive,2
+FB_0082,The recruiter informed me that included a technical interview based on the current application status.,neutral,1
+FB_0083,My experience was frustrating because I was left waiting without an explanation which made the experience disappointing.,negative,0
+FB_0084,I felt ignored after the company repeatedly changed the schedule and I could not understand the next steps.,negative,0
+FB_0085,My experience was positive because the interviewers showed genuine interest and I felt confident throughout the process.,positive,2
+FB_0086,I would recommend the process because I understood every stage of the process which made everything easier.,positive,2
+FB_0087,My experience was frustrating because the hiring team failed to explain its decision and I could not understand the next steps.,negative,0
+FB_0088,Unfortunately the company repeatedly changed the schedule so I would not recommend the process.,negative,0
+FB_0089,The recruitment process was difficult because the interview was cancelled without notice and the experience felt unprofessional.,negative,0
+FB_0090,I was unhappy that the recruiter communicated very poorly and this affected my confidence in the company.,negative,0
+FB_0091,I had a poor experience when the company repeatedly changed the schedule and this affected my confidence in the company.,negative,0
+FB_0092,The interview process included a technical interview based on the current application status.,neutral,1
+FB_0093,I was unhappy that the company did not respect the agreed timeline which wasted my time.,negative,0
+FB_0094,My application is currently asked about my previous experience as communicated by the recruiter.,neutral,1
+FB_0095,I felt ignored after the interviewers appeared unprepared so I would not recommend the process.,negative,0
+FB_0096,The recruiter informed me that waiting for a response after the interview as communicated by the recruiter.,neutral,1
+FB_0097,I am still requires further review of my CV and the next step is pending.,neutral,1
+FB_0098,I felt welcomed when the recruiter answered all my questions clearly and the process felt transparent.,positive,2
+FB_0099,The hiring team did well because the recruiter responded quickly to my messages and the process felt transparent.,positive,2
+FB_0100,I appreciated that the hiring team explained the role in detail which made the experience enjoyable.,positive,2
+FB_0101,At this stage has moved to the next interview stage based on the current application status.,neutral,1
+FB_0102,I felt welcomed when the team provided helpful guidance which made everything easier.,positive,2
+FB_0103,The recruitment process was difficult because the company repeatedly changed the schedule and this affected my confidence in the company.,negative,0
+FB_0104,The interview was enjoyable because the recruiter answered all my questions clearly which showed professionalism.,positive,2
+FB_0105,The hiring team confirmed receipt of my application without any confirmed outcome.,neutral,1
+FB_0106,The interview process has moved to the next interview stage and the next step is pending.,neutral,1
+FB_0107,The recruiter impressed me when communication remained consistent throughout which showed professionalism.,positive,2
+FB_0108,I was disappointed because the application process lacked transparency so I would not recommend the process.,negative,0
+FB_0109,As part of the recruitment process under review by the recruitment team and the next step is pending.,neutral,1
+FB_0110,The interview was enjoyable because the interview was well organized which made everything easier.,positive,2
+FB_0111,The hiring team included a technical interview based on the current application status.,neutral,1
+FB_0112,I was disappointed because the interview was cancelled without notice and I expected better communication.,negative,0
+FB_0113,The recruitment process was difficult because my application received no useful feedback which wasted my time.,negative,0
+FB_0114,The hiring team included a technical interview according to the information I received.,neutral,1
+FB_0115,Unfortunately the recruiter communicated very poorly which wasted my time.,negative,0
+FB_0116,The hiring team has moved to the next interview stage and I will wait for an update.,neutral,1
+FB_0117,The interview was enjoyable because the company communicated its expectations clearly and I would gladly apply again.,positive,2
+FB_0118,The recruiter informed me that confirmed receipt of my application according to the information I received.,neutral,1
+FB_0119,Unfortunately my application received no useful feedback and I could not understand the next steps.,negative,0
+FB_0120,The hiring team provided information about the role based on the current application status.,neutral,1
+FB_0121,I was unhappy that the application process lacked transparency and I expected better communication.,negative,0
+FB_0122,I felt welcomed when the interviewers showed genuine interest and I felt respected as an applicant.,positive,2
+FB_0123,I was unhappy that I was left waiting without an explanation which made the experience disappointing.,negative,0
+FB_0124,The hiring team is waiting for feedback from the interviewer with no final decision available yet.,neutral,1
+FB_0125,The recruiter informed me that requested additional documents from me with no final decision available yet.,neutral,1
+FB_0126,The hiring experience suffered because the interview was cancelled without notice which wasted my time.,negative,0
+FB_0127,I had a poor experience when the recruiter communicated very poorly which wasted my time.,negative,0
+FB_0128,The recruitment process was difficult because the recruiter communicated very poorly and this affected my confidence in the company.,negative,0
+FB_0129,I was unhappy that the application process lacked transparency which made the process stressful.,negative,0
+FB_0130,Unfortunately I was left waiting without an explanation and the experience felt unprofessional.,negative,0
+FB_0131,I am still is waiting for feedback from the interviewer based on the current application status.,neutral,1
+FB_0132,The hiring team did well because the recruiter answered all my questions clearly and the process felt transparent.,positive,2
+FB_0133,As part of the recruitment process asked about my previous experience and I will wait for an update.,neutral,1
+FB_0134,I appreciated that the interviewers showed genuine interest which made everything easier.,positive,2
+FB_0135,I had a poor experience when I was left waiting without an explanation and the experience felt unprofessional.,negative,0
+FB_0136,I would recommend the process because the hiring team explained the role in detail and I would gladly apply again.,positive,2
+FB_0137,Unfortunately the interview was cancelled without notice and I could not understand the next steps.,negative,0
+FB_0138,The recruitment process was difficult because the application process lacked transparency and this affected my confidence in the company.,negative,0
+FB_0139,The recruitment process was difficult because I received conflicting information about the role which wasted my time.,negative,0
+FB_0140,The recruitment process was difficult because I was left waiting without an explanation which made the experience disappointing.,negative,0
+FB_0141,My experience was positive because the company communicated its expectations clearly which showed professionalism.,positive,2
+FB_0142,The hiring team did well because the recruiter answered all my questions clearly so I have a positive impression of the company.,positive,2
+FB_0143,The hiring team did well because the recruiter respected my time which made everything easier.,positive,2
+FB_0144,I had a poor experience when the interviewers appeared unprepared and the experience felt unprofessional.,negative,0
+FB_0145,The interview was enjoyable because the recruiter respected my time so I have a positive impression of the company.,positive,2
+FB_0146,The interview process under review by the recruitment team and the next step is pending.,neutral,1
+FB_0147,As part of the recruitment process shared the expected recruitment timeline without any confirmed outcome.,neutral,1
+FB_0148,The interview was enjoyable because the company provided timely updates and I would gladly apply again.,positive,2
+FB_0149,I recently involves an online assessment as communicated by the recruiter.,neutral,1
+FB_0150,As part of the recruitment process confirmed receipt of my application without any confirmed outcome.,neutral,1
+FB_0151,As part of the recruitment process confirmed receipt of my application and the next step is pending.,neutral,1
+FB_0152,The interview was enjoyable because the team provided helpful guidance and I would gladly apply again.,positive,2
+FB_0153,The interview process shared the expected recruitment timeline and I am waiting for further information.,neutral,1
+FB_0154,I was disappointed because the recruiter communicated very poorly which wasted my time.,negative,0
+FB_0155,The hiring experience suffered because I was left waiting without an explanation so I would not recommend the process.,negative,0
+FB_0156,I was pleased that the application process was straightforward and I would gladly apply again.,positive,2
+FB_0157,I felt welcomed when the team provided helpful guidance and I felt respected as an applicant.,positive,2
+FB_0158,The recruitment process was difficult because I could not get clarification about the position which wasted my time.,negative,0
+FB_0159,I am still asked about my previous experience according to the information I received.,neutral,1
+FB_0160,The recruiter informed me that is waiting for feedback from the interviewer according to the information I received.,neutral,1
+FB_0161,I would recommend the process because the team provided helpful guidance and the process felt transparent.,positive,2
+FB_0162,I am still confirmed receipt of my application without any confirmed outcome.,neutral,1
+FB_0163,At this stage confirmed receipt of my application according to the information I received.,neutral,1
+FB_0164,I would recommend the process because the interviewers were friendly and professional and I felt respected as an applicant.,positive,2
+FB_0165,I felt ignored after my application received no useful feedback which wasted my time.,negative,0
+FB_0166,I would recommend the process because the interview was well organized which showed professionalism.,positive,2
+FB_0167,The interview process is waiting for feedback from the interviewer and I will wait for an update.,neutral,1
+FB_0168,I was pleased that the recruiter respected my time and I felt respected as an applicant.,positive,2
+FB_0169,I was pleased that the interviewers showed genuine interest and I felt respected as an applicant.,positive,2
+FB_0170,The hiring team provided information about the role and the next step is pending.,neutral,1
+FB_0171,The recruiter informed me that requested additional documents from me without any confirmed outcome.,neutral,1
+FB_0172,The recruiter impressed me when the company provided timely updates and I would gladly apply again.,positive,2
+FB_0173,I felt ignored after the hiring team failed to explain its decision which made the process stressful.,negative,0
+FB_0174,I recently confirmed receipt of my application based on the current application status.,neutral,1
+FB_0175,I felt welcomed when the recruiter responded quickly to my messages and I would gladly apply again.,positive,2
+FB_0176,My experience was positive because the recruiter responded quickly to my messages which made the experience enjoyable.,positive,2
+FB_0177,The interview process confirmed receipt of my application and the next step is pending.,neutral,1
+FB_0178,My application is currently asked about my previous experience and the next step is pending.,neutral,1
+FB_0179,I felt ignored after I could not get clarification about the position and the experience felt unprofessional.,negative,0
+FB_0180,The hiring experience suffered because the recruiter communicated very poorly which made the process stressful.,negative,0
+FB_0181,The hiring experience suffered because my application received no useful feedback and this affected my confidence in the company.,negative,0
+FB_0182,I felt welcomed when I understood every stage of the process and the process felt transparent.,positive,2
+FB_0183,The recruiter informed me that confirmed receipt of my application and I am waiting for further information.,neutral,1
+FB_0184,The recruiter impressed me when the hiring team explained the role in detail which made everything easier.,positive,2
+FB_0185,I was disappointed because I was left waiting without an explanation and this affected my confidence in the company.,negative,0
+FB_0186,The recruiter informed me that waiting for a response after the interview and I am waiting for further information.,neutral,1
+FB_0187,The recruitment process was difficult because my follow-up messages went unanswered and I expected better communication.,negative,0
+FB_0188,I was disappointed because the interviewers appeared unprepared and the experience felt unprofessional.,negative,0
+FB_0189,I was unhappy that the recruiter never answered my questions and this affected my confidence in the company.,negative,0
+FB_0190,My experience was positive because the recruiter answered all my questions clearly which showed professionalism.,positive,2
+FB_0191,I had a poor experience when I was left waiting without an explanation which made the experience disappointing.,negative,0
+FB_0192,I would recommend the process because the recruiter responded quickly to my messages and I felt confident throughout the process.,positive,2
+FB_0193,The interview process shared the expected recruitment timeline as communicated by the recruiter.,neutral,1
+FB_0194,Unfortunately I was left waiting without an explanation and I expected better communication.,negative,0
+FB_0195,My experience was positive because the recruiter responded quickly to my messages and the process felt transparent.,positive,2
+FB_0196,My application is currently included a technical interview according to the information I received.,neutral,1
+FB_0197,At this stage scheduled an initial screening call and I am waiting for further information.,neutral,1
+FB_0198,The recruiter impressed me when the recruiter answered all my questions clearly so I have a positive impression of the company.,positive,2
+FB_0199,I would recommend the process because the interviewers showed genuine interest and I felt confident throughout the process.,positive,2
+FB_0200,My experience was positive because the company provided timely updates so I have a positive impression of the company.,positive,2
+FB_0201,The interview was enjoyable because the company provided timely updates which showed professionalism.,positive,2
+FB_0202,As part of the recruitment process asked about my previous experience and the next step is pending.,neutral,1
+FB_0203,The interview process involves an online assessment as communicated by the recruiter.,neutral,1
+FB_0204,The hiring team waiting for a response after the interview and the next step is pending.,neutral,1
+FB_0205,The hiring experience suffered because the interview was cancelled without notice and I expected better communication.,negative,0
+FB_0206,I felt ignored after the application process lacked transparency so I would not recommend the process.,negative,0
+FB_0207,The hiring team provided information about the role and I am waiting for further information.,neutral,1
+FB_0208,As part of the recruitment process included a technical interview based on the current application status.,neutral,1
+FB_0209,The recruitment process was difficult because the interview was cancelled without notice which made the process stressful.,negative,0
+FB_0210,The recruiter impressed me when the recruiter responded quickly to my messages which showed professionalism.,positive,2
+FB_0211,The hiring team did well because the interviewers showed genuine interest and I would gladly apply again.,positive,2
+FB_0212,The recruiter impressed me when the interviewers were friendly and professional and I would gladly apply again.,positive,2
+FB_0213,I was pleased that the company communicated its expectations clearly so I have a positive impression of the company.,positive,2
+FB_0214,At this stage confirmed receipt of my application and I will wait for an update.,neutral,1
+FB_0215,I was pleased that the recruiter respected my time which made everything easier.,positive,2
+FB_0216,Unfortunately the application process lacked transparency and I could not understand the next steps.,negative,0
+FB_0217,I had a poor experience when the recruiter communicated very poorly and I could not understand the next steps.,negative,0
+FB_0218,I was disappointed because my application received no useful feedback and I expected better communication.,negative,0
+FB_0219,I am still has not announced a final decision as communicated by the recruiter.,neutral,1
+FB_0220,The interview was enjoyable because the team provided helpful guidance and I felt respected as an applicant.,positive,2
+FB_0221,The hiring experience suffered because the company repeatedly changed the schedule and I expected better communication.,negative,0
+FB_0222,I was unhappy that I could not get clarification about the position and this affected my confidence in the company.,negative,0
+FB_0223,As part of the recruitment process is waiting for feedback from the interviewer and I will wait for an update.,neutral,1
+FB_0224,The interview process asked about my previous experience based on the current application status.,neutral,1
+FB_0225,I recently is waiting for feedback from the interviewer without any confirmed outcome.,neutral,1
+FB_0226,The interview process waiting for a response after the interview according to the information I received.,neutral,1
+FB_0227,The interview process requested additional documents from me and I will wait for an update.,neutral,1
+FB_0228,I would recommend the process because the recruiter respected my time so I have a positive impression of the company.,positive,2
+FB_0229,The hiring team under review by the recruitment team and the next step is pending.,neutral,1
+FB_0230,I felt ignored after the company did not respect the agreed timeline and I could not understand the next steps.,negative,0
+FB_0231,As part of the recruitment process is waiting for feedback from the interviewer according to the information I received.,neutral,1
+FB_0232,I was disappointed because I received conflicting information about the role so I would not recommend the process.,negative,0
+FB_0233,Unfortunately my application received no useful feedback which made the experience disappointing.,negative,0
+FB_0234,The hiring team involves an online assessment with no final decision available yet.,neutral,1
+FB_0235,I would recommend the process because I understood every stage of the process and I felt respected as an applicant.,positive,2
+FB_0236,The hiring experience suffered because I received conflicting information about the role and I expected better communication.,negative,0
+FB_0237,The hiring team did well because communication remained consistent throughout which made everything easier.,positive,2
+FB_0238,My application is currently confirmed receipt of my application based on the current application status.,neutral,1
+FB_0239,The recruitment process was difficult because I was left waiting without an explanation which made the process stressful.,negative,0
+FB_0240,I was pleased that the company communicated its expectations clearly and the process felt transparent.,positive,2
+FB_0241,My experience was frustrating because the interviewers appeared unprepared and I expected better communication.,negative,0
+FB_0242,I appreciated that the hiring team explained the role in detail and I would gladly apply again.,positive,2
+FB_0243,I felt welcomed when communication remained consistent throughout and I would gladly apply again.,positive,2
+FB_0244,The hiring team provided information about the role without any confirmed outcome.,neutral,1
+FB_0245,I felt ignored after the hiring team failed to explain its decision and I expected better communication.,negative,0
+FB_0246,I was unhappy that the hiring team failed to explain its decision which made the experience disappointing.,negative,0
+FB_0247,I had a poor experience when the hiring team failed to explain its decision which made the process stressful.,negative,0
+FB_0248,I had a poor experience when the company repeatedly changed the schedule and I could not understand the next steps.,negative,0
+FB_0249,I recently scheduled an initial screening call and I am waiting for further information.,neutral,1
+FB_0250,At this stage asked about my previous experience based on the current application status.,neutral,1
+FB_0251,My experience was positive because the interview was well organized and the process felt transparent.,positive,2
+FB_0252,The recruitment process was difficult because the recruiter never answered my questions and this affected my confidence in the company.,negative,0
+FB_0253,The interview was enjoyable because communication remained consistent throughout and I would gladly apply again.,positive,2
+FB_0254,I was disappointed because my application received no useful feedback and this affected my confidence in the company.,negative,0
+FB_0255,I felt ignored after the recruiter never answered my questions which made the process stressful.,negative,0
+FB_0256,I recently waiting for a response after the interview with no final decision available yet.,neutral,1
+FB_0257,At this stage included a technical interview according to the information I received.,neutral,1
+FB_0258,The hiring experience suffered because the company did not respect the agreed timeline which made the process stressful.,negative,0
+FB_0259,My experience was positive because I understood every stage of the process which made the experience enjoyable.,positive,2
+FB_0260,The recruitment process was difficult because the interview was cancelled without notice so I would not recommend the process.,negative,0
+FB_0261,The recruiter informed me that requires further review of my CV based on the current application status.,neutral,1
+FB_0262,I would recommend the process because I received constructive feedback which made everything easier.,positive,2
+FB_0263,I felt welcomed when the team provided helpful guidance and the process felt transparent.,positive,2
+FB_0264,I am still under review by the recruitment team and I will wait for an update.,neutral,1
+FB_0265,The hiring team has not announced a final decision and I am waiting for further information.,neutral,1
+FB_0266,The hiring team did well because the recruiter responded quickly to my messages which made everything easier.,positive,2
+FB_0267,The interview process has not announced a final decision and I am waiting for further information.,neutral,1
+FB_0268,Unfortunately my follow-up messages went unanswered so I would not recommend the process.,negative,0
+FB_0269,As part of the recruitment process has not announced a final decision as communicated by the recruiter.,neutral,1
+FB_0270,My experience was frustrating because my application received no useful feedback which made the process stressful.,negative,0
+FB_0271,At this stage is waiting for feedback from the interviewer and I am waiting for further information.,neutral,1
+FB_0272,My experience was frustrating because my follow-up messages went unanswered and I could not understand the next steps.,negative,0
+FB_0273,The recruiter informed me that shared the expected recruitment timeline and I am waiting for further information.,neutral,1
+FB_0274,I was unhappy that the company repeatedly changed the schedule which made the process stressful.,negative,0
+FB_0275,I was pleased that the recruiter respected my time and I would gladly apply again.,positive,2
+FB_0276,I recently has moved to the next interview stage and the next step is pending.,neutral,1
+FB_0277,Unfortunately the hiring team failed to explain its decision and the experience felt unprofessional.,negative,0
+FB_0278,I am still is waiting for feedback from the interviewer according to the information I received.,neutral,1
+FB_0279,I am still involves an online assessment based on the current application status.,neutral,1
+FB_0280,I appreciated that the team provided helpful guidance so I have a positive impression of the company.,positive,2
+FB_0281,Unfortunately the recruiter never answered my questions and I expected better communication.,negative,0
+FB_0282,I was pleased that the application process was straightforward and the process felt transparent.,positive,2
+FB_0283,The hiring team shared the expected recruitment timeline and I am waiting for further information.,neutral,1
+FB_0284,I was pleased that the hiring team explained the role in detail and I would gladly apply again.,positive,2
+FB_0285,The hiring experience suffered because I received conflicting information about the role and this affected my confidence in the company.,negative,0
+FB_0286,As part of the recruitment process is waiting for feedback from the interviewer based on the current application status.,neutral,1
+FB_0287,The interview process involves an online assessment without any confirmed outcome.,neutral,1
+FB_0288,I was disappointed because the interviewers appeared unprepared so I would not recommend the process.,negative,0
+FB_0289,My experience was frustrating because the recruiter never answered my questions which made the process stressful.,negative,0
+FB_0290,My experience was positive because the interviewers showed genuine interest which showed professionalism.,positive,2
+FB_0291,As part of the recruitment process provided information about the role with no final decision available yet.,neutral,1
+FB_0292,I had a poor experience when I could not get clarification about the position which made the process stressful.,negative,0
+FB_0293,I would recommend the process because the company communicated its expectations clearly and I felt respected as an applicant.,positive,2
+FB_0294,I was unhappy that I received conflicting information about the role which wasted my time.,negative,0
+FB_0295,My application is currently confirmed receipt of my application without any confirmed outcome.,neutral,1
+FB_0296,Unfortunately my application received no useful feedback and I expected better communication.,negative,0
+FB_0297,I felt ignored after the company did not respect the agreed timeline which made the process stressful.,negative,0
+FB_0298,I am still confirmed receipt of my application as communicated by the recruiter.,neutral,1
+FB_0299,My application is currently has moved to the next interview stage and I am waiting for further information.,neutral,1
+FB_0300,My application is currently scheduled an initial screening call with no final decision available yet.,neutral,1
+FB_0301,As part of the recruitment process has moved to the next interview stage and I am waiting for further information.,neutral,1
+FB_0302,My experience was frustrating because I was left waiting without an explanation and the experience felt unprofessional.,negative,0
+FB_0303,At this stage confirmed receipt of my application based on the current application status.,neutral,1
+FB_0304,The interview process scheduled an initial screening call without any confirmed outcome.,neutral,1
+FB_0305,The interview was enjoyable because the company communicated its expectations clearly so I have a positive impression of the company.,positive,2
+FB_0306,The hiring team involves an online assessment and I will wait for an update.,neutral,1
+FB_0307,The hiring team did well because the team provided helpful guidance so I have a positive impression of the company.,positive,2
+FB_0308,My experience was positive because the recruiter respected my time which made the experience enjoyable.,positive,2
+FB_0309,At this stage requested additional documents from me based on the current application status.,neutral,1
+FB_0310,I was pleased that communication remained consistent throughout so I have a positive impression of the company.,positive,2
+FB_0311,My application is currently requires further review of my CV without any confirmed outcome.,neutral,1
+FB_0312,As part of the recruitment process scheduled an initial screening call based on the current application status.,neutral,1
+FB_0313,At this stage scheduled an initial screening call based on the current application status.,neutral,1
+FB_0314,I would recommend the process because the recruiter answered all my questions clearly so I have a positive impression of the company.,positive,2
+FB_0315,I felt ignored after I received conflicting information about the role and I could not understand the next steps.,negative,0
+FB_0316,My experience was frustrating because I received conflicting information about the role and I could not understand the next steps.,negative,0
+FB_0317,I felt welcomed when the application process was straightforward and I felt respected as an applicant.,positive,2
+FB_0318,I would recommend the process because the interview was well organized and I felt respected as an applicant.,positive,2
+FB_0319,The recruiter impressed me when the application process was straightforward and I felt respected as an applicant.,positive,2
+FB_0320,I appreciated that the interviewers were friendly and professional and I felt respected as an applicant.,positive,2
+FB_0321,I was disappointed because the promised update never arrived which made the process stressful.,negative,0
+FB_0322,The recruiter impressed me when the hiring team explained the role in detail and I felt confident throughout the process.,positive,2
+FB_0323,I was pleased that communication remained consistent throughout which made everything easier.,positive,2
+FB_0324,At this stage requested additional documents from me and I am waiting for further information.,neutral,1
+FB_0325,The hiring team did well because I understood every stage of the process so I have a positive impression of the company.,positive,2
+FB_0326,I recently asked about my previous experience without any confirmed outcome.,neutral,1
+FB_0327,Unfortunately the hiring team failed to explain its decision so I would not recommend the process.,negative,0
+FB_0328,As part of the recruitment process requires further review of my CV and I will wait for an update.,neutral,1
+FB_0329,The interview process waiting for a response after the interview and the next step is pending.,neutral,1
+FB_0330,The recruiter informed me that provided information about the role without any confirmed outcome.,neutral,1
+FB_0331,As part of the recruitment process provided information about the role and I will wait for an update.,neutral,1
+FB_0332,The recruitment process was difficult because the company did not respect the agreed timeline and this affected my confidence in the company.,negative,0
+FB_0333,As part of the recruitment process under review by the recruitment team without any confirmed outcome.,neutral,1
+FB_0334,The recruitment process was difficult because the company repeatedly changed the schedule so I would not recommend the process.,negative,0
+FB_0335,Unfortunately the recruiter never answered my questions which wasted my time.,negative,0
+FB_0336,My experience was positive because the recruiter respected my time and I felt respected as an applicant.,positive,2
+FB_0337,My experience was frustrating because I received conflicting information about the role which made the process stressful.,negative,0
+FB_0338,I was disappointed because my follow-up messages went unanswered which wasted my time.,negative,0
+FB_0339,I recently requires further review of my CV and the next step is pending.,neutral,1
+FB_0340,I was pleased that the interviewers were friendly and professional which showed professionalism.,positive,2
+FB_0341,The interview was enjoyable because the company provided timely updates which made the experience enjoyable.,positive,2
+FB_0342,My experience was frustrating because I received conflicting information about the role and I expected better communication.,negative,0
+FB_0343,I appreciated that the team provided helpful guidance which made the experience enjoyable.,positive,2
+FB_0344,I felt ignored after my application received no useful feedback and the experience felt unprofessional.,negative,0
+FB_0345,I was pleased that the company communicated its expectations clearly which showed professionalism.,positive,2
+FB_0346,The hiring team asked about my previous experience and the next step is pending.,neutral,1
+FB_0347,I recently requires further review of my CV according to the information I received.,neutral,1
+FB_0348,My experience was frustrating because my follow-up messages went unanswered so I would not recommend the process.,negative,0
+FB_0349,The hiring experience suffered because I could not get clarification about the position and this affected my confidence in the company.,negative,0
+FB_0350,The hiring experience suffered because the company repeatedly changed the schedule which made the experience disappointing.,negative,0
+FB_0351,I was unhappy that the company repeatedly changed the schedule which made the experience disappointing.,negative,0
+FB_0352,My experience was positive because the recruiter respected my time so I have a positive impression of the company.,positive,2
+FB_0353,The recruiter impressed me when the company provided timely updates and I felt respected as an applicant.,positive,2
+FB_0354,I was unhappy that my application received no useful feedback and the experience felt unprofessional.,negative,0
+FB_0355,I would recommend the process because the application process was straightforward and the process felt transparent.,positive,2
+FB_0356,I felt welcomed when the interviewers were friendly and professional which made everything easier.,positive,2
+FB_0357,I appreciated that I understood every stage of the process and I felt respected as an applicant.,positive,2
+FB_0358,I was pleased that the interviewers showed genuine interest which made the experience enjoyable.,positive,2
+FB_0359,The recruiter impressed me when the company communicated its expectations clearly which made the experience enjoyable.,positive,2
+FB_0360,I would recommend the process because the application process was straightforward which made everything easier.,positive,2
+FB_0361,The recruiter informed me that scheduled an initial screening call and the next step is pending.,neutral,1
+FB_0362,I had a poor experience when the application process lacked transparency which wasted my time.,negative,0
+FB_0363,I appreciated that the interview was well organized which made everything easier.,positive,2
+FB_0364,I recently has moved to the next interview stage and I am waiting for further information.,neutral,1
+FB_0365,My experience was frustrating because I received conflicting information about the role which made the experience disappointing.,negative,0
+FB_0366,I am still has moved to the next interview stage as communicated by the recruiter.,neutral,1
+FB_0367,I would recommend the process because the company provided timely updates which made everything easier.,positive,2
+FB_0368,The recruiter informed me that included a technical interview and the next step is pending.,neutral,1
+FB_0369,I felt ignored after I could not get clarification about the position and this affected my confidence in the company.,negative,0
+FB_0370,Unfortunately the recruiter never answered my questions and the experience felt unprofessional.,negative,0
+FB_0371,The recruiter informed me that has not announced a final decision with no final decision available yet.,neutral,1
+FB_0372,I appreciated that the recruiter respected my time and the process felt transparent.,positive,2
+FB_0373,I was unhappy that the application process lacked transparency which wasted my time.,negative,0
+FB_0374,I was unhappy that the interview was cancelled without notice which made the experience disappointing.,negative,0
+FB_0375,The interview process has moved to the next interview stage based on the current application status.,neutral,1
+FB_0376,I appreciated that the hiring team explained the role in detail and I felt respected as an applicant.,positive,2
+FB_0377,The hiring experience suffered because the company repeatedly changed the schedule which wasted my time.,negative,0
+FB_0378,As part of the recruitment process requested additional documents from me as communicated by the recruiter.,neutral,1
+FB_0379,At this stage has moved to the next interview stage without any confirmed outcome.,neutral,1
+FB_0380,I appreciated that the hiring team explained the role in detail so I have a positive impression of the company.,positive,2
+FB_0381,The interview process confirmed receipt of my application as communicated by the recruiter.,neutral,1
+FB_0382,The hiring experience suffered because the recruiter communicated very poorly which made the experience disappointing.,negative,0
+FB_0383,I was pleased that the interviewers showed genuine interest which showed professionalism.,positive,2
+FB_0384,I am still under review by the recruitment team with no final decision available yet.,neutral,1
+FB_0385,My experience was positive because communication remained consistent throughout which made the experience enjoyable.,positive,2
+FB_0386,The hiring team did well because the recruiter answered all my questions clearly and I felt confident throughout the process.,positive,2
+FB_0387,At this stage under review by the recruitment team and the next step is pending.,neutral,1
+FB_0388,At this stage under review by the recruitment team without any confirmed outcome.,neutral,1
+FB_0389,I was disappointed because the recruiter never answered my questions which made the experience disappointing.,negative,0
+FB_0390,The hiring team did well because the interviewers showed genuine interest and the process felt transparent.,positive,2
+FB_0391,The hiring team included a technical interview and I am waiting for further information.,neutral,1
+FB_0392,I would recommend the process because communication remained consistent throughout and the process felt transparent.,positive,2
+FB_0393,I would recommend the process because the hiring team explained the role in detail and I felt confident throughout the process.,positive,2
+FB_0394,I would recommend the process because the company provided timely updates which made the experience enjoyable.,positive,2
+FB_0395,I had a poor experience when I received conflicting information about the role and I expected better communication.,negative,0
+FB_0396,I appreciated that I understood every stage of the process and I would gladly apply again.,positive,2
+FB_0397,Unfortunately the interviewers appeared unprepared and I could not understand the next steps.,negative,0
+FB_0398,As part of the recruitment process under review by the recruitment team and I am waiting for further information.,neutral,1
+FB_0399,My experience was positive because I received constructive feedback and the process felt transparent.,positive,2
+FB_0400,I was pleased that the team provided helpful guidance so I have a positive impression of the company.,positive,2

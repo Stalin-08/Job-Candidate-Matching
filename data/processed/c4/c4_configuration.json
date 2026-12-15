@@ -1,0 +1,23 @@
+{
+    "random_seed": 42,
+    "word2vec_architecture": "Skip-gram",
+    "word2vec_dimensions": 50,
+    "word2vec_window": 3,
+    "word2vec_epochs": 100,
+    "word2vec_min_count": 1,
+    "word2vec_workers": 1,
+    "word2vec_training_data": "Unique training CV corpus only",
+    "tfidf_training_data": "Unique training CVs and JDs",
+    "word2vec_hybrid": {
+        "semantic_weight": 0.8,
+        "skill_weight": 0.2,
+        "selection_metric": "Validation MAP"
+    },
+    "tfidf_hybrid": {
+        "tfidf_weight": 1.0,
+        "skill_weight": 0.0,
+        "selection_metric": "Validation MAP"
+    },
+    "final_evaluation_data": "Held-out test candidates",
+    "relevance_definition": "Same job family proxy label"
+}

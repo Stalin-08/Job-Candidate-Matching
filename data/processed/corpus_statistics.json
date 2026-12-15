@@ -1,0 +1,40 @@
+{
+    "random_seed": 42,
+    "total_cvs": 600,
+    "total_job_descriptions": 6,
+    "total_documents": 606,
+    "total_tokens": 20492,
+    "vocabulary_size": 472,
+    "average_tokens_per_document": 33.82,
+    "top_20_terms": {
+        "skill": 1319,
+        "include": 1206,
+        "experience": 612,
+        "data": 607,
+        "interested": 600,
+        "additional": 600,
+        "level": 600,
+        "year": 600,
+        "bachelor": 471,
+        "engineering": 449,
+        "learning": 404,
+        "science": 391,
+        "git": 378,
+        "project": 374,
+        "python": 373,
+        "linux": 315,
+        "technology": 288,
+        "testing": 275,
+        "teamwork": 266,
+        "software": 256
+    },
+    "cv_family_distribution": {
+        "Data Science": 100,
+        "Data Engineering": 100,
+        "Software Engineering": 100,
+        "Machine Learning Engineering": 100,
+        "Web Development": 100,
+        "Cybersecurity": 100
+    },
+    "split_strategy": "70% train, 15% validation, 15% test; split by candidate ID"
+}

@@ -1,0 +1,541 @@
+candidate_id,job_id,candidate_family,job_family,relevance_label,skill_score,tfidf_score,hybrid_score,matched_skills,missing_skills,predicted_label,rank
+CAND_0087,JOB_001,Data Science,Data Science,1,1.0,0.1918166655976378,0.3534533324781103,"Data Visualization, Machine Learning, NumPy, Pandas, Python, SQL, Statistics",,1,1
+CAND_0025,JOB_001,Data Science,Data Science,1,0.7143,0.24909144202298777,0.34213315361839025,"Data Visualization, Machine Learning, NumPy, Pandas, Statistics","Python, SQL",1,2
+CAND_0089,JOB_001,Data Science,Data Science,1,1.0,0.16705847200781576,0.3336467776062526,"Data Visualization, Machine Learning, NumPy, Pandas, Python, SQL, Statistics",,1,3
+CAND_0080,JOB_001,Data Science,Data Science,1,0.8571,0.19486721600832357,0.32731377280665885,"Data Visualization, Machine Learning, NumPy, Python, SQL, Statistics",Pandas,1,4
+CAND_0082,JOB_001,Data Science,Data Science,1,1.0,0.15863383119040192,0.3269070649523216,"Data Visualization, Machine Learning, NumPy, Pandas, Python, SQL, Statistics",,1,5
+CAND_0012,JOB_001,Data Science,Data Science,1,1.0,0.15834586116350222,0.3266766889308018,"Data Visualization, Machine Learning, NumPy, Pandas, Python, SQL, Statistics",,1,6
+CAND_0056,JOB_001,Data Science,Data Science,1,0.8571,0.17166154706163636,0.3087492376493091,"Data Visualization, Machine Learning, Pandas, Python, SQL, Statistics",NumPy,1,7
+CAND_0023,JOB_001,Data Science,Data Science,1,0.8571,0.1548324120065551,0.2952859296052441,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",Python,1,8
+CAND_0077,JOB_001,Data Science,Data Science,1,0.8571,0.14762985515962151,0.28952388412769725,"Machine Learning, NumPy, Pandas, Python, SQL, Statistics",Data Visualization,1,9
+CAND_0091,JOB_001,Data Science,Data Science,1,0.7143,0.14590221324545544,0.25958177059636434,"Machine Learning, NumPy, Pandas, Python, Statistics","Data Visualization, SQL",1,10
+CAND_0030,JOB_001,Data Science,Data Science,1,0.7143,0.13055930537187027,0.24730744429749624,"Data Visualization, NumPy, Pandas, Python, Statistics","Machine Learning, SQL",1,11
+CAND_0040,JOB_001,Data Science,Data Science,1,0.5714,0.16038590356985616,0.24258872285588495,"Data Visualization, Machine Learning, NumPy, Statistics","Pandas, Python, SQL",1,12
+CAND_0076,JOB_001,Data Science,Data Science,1,0.7143,0.11410596630136755,0.23414477304109405,"Machine Learning, NumPy, Python, SQL, Statistics","Data Visualization, Pandas",1,13
+CAND_0083,JOB_001,Data Science,Data Science,1,0.5714,0.14191846491698487,0.2278147719335879,"Machine Learning, NumPy, Pandas, SQL","Data Visualization, Python, Statistics",1,14
+CAND_0071,JOB_001,Data Science,Data Science,1,0.5714,0.13503686857540284,0.22230949486032228,"Data Visualization, NumPy, Pandas, Python","Machine Learning, SQL, Statistics",1,15
+CAND_0073,JOB_001,Data Science,Data Science,1,0.5714,0.12279537456911904,0.21251629965529523,"Data Visualization, NumPy, Python, Statistics","Machine Learning, Pandas, SQL",1,16
+CAND_0034,JOB_001,Data Science,Data Science,1,0.5714,0.10344956214665482,0.19703964971732385,"Machine Learning, Pandas, Python, SQL","Data Visualization, NumPy, Statistics",1,17
+CAND_0016,JOB_001,Data Science,Data Science,1,0.5714,0.09814844968809922,0.1927987597504794,"NumPy, Pandas, SQL, Statistics","Data Visualization, Machine Learning, Python",1,18
+CAND_0090,JOB_001,Data Science,Data Science,1,0.5714,0.08116371105475638,0.1792109688438051,"Pandas, Python, SQL, Statistics","Data Visualization, Machine Learning, NumPy",1,19
+CAND_0031,JOB_001,Data Science,Data Science,1,0.2857,0.12783911721219154,0.15941129376975324,"Data Visualization, NumPy","Machine Learning, Pandas, Python, SQL, Statistics",1,20
+CAND_0011,JOB_001,Data Science,Data Science,1,0.4286,0.08634463879341213,0.15479571103472972,"Machine Learning, Pandas, Python","Data Visualization, NumPy, SQL, Statistics",1,21
+CAND_0133,JOB_001,Data Engineering,Data Science,0,0.2857,0.09557006818067794,0.13359605454454235,"Python, SQL","Data Visualization, Machine Learning, NumPy, Pandas, Statistics",0,22
+CAND_0354,JOB_001,Machine Learning Engineering,Data Science,0,0.2857,0.08583152683747255,0.12580522146997805,"Machine Learning, Python","Data Visualization, NumPy, Pandas, SQL, Statistics",0,23
+CAND_0110,JOB_001,Data Engineering,Data Science,0,0.2857,0.07144894060990487,0.1142991524879239,"Python, SQL","Data Visualization, Machine Learning, NumPy, Pandas, Statistics",0,24
+CAND_0365,JOB_001,Machine Learning Engineering,Data Science,0,0.2857,0.06906014032687843,0.11238811226150275,"Machine Learning, Python","Data Visualization, NumPy, Pandas, SQL, Statistics",0,25
+CAND_0357,JOB_001,Machine Learning Engineering,Data Science,0,0.2857,0.06834055055411191,0.11181244044328953,"Machine Learning, Python","Data Visualization, NumPy, Pandas, SQL, Statistics",0,26
+CAND_0301,JOB_001,Machine Learning Engineering,Data Science,0,0.2857,0.06786090047534217,0.11142872038027374,"Machine Learning, Python","Data Visualization, NumPy, Pandas, SQL, Statistics",0,27
+CAND_0159,JOB_001,Data Engineering,Data Science,0,0.2857,0.06636309938725747,0.11023047950980598,"Python, SQL","Data Visualization, Machine Learning, NumPy, Pandas, Statistics",0,28
+CAND_0383,JOB_001,Machine Learning Engineering,Data Science,0,0.2857,0.06014709742973285,0.10525767794378629,"Machine Learning, Python","Data Visualization, NumPy, Pandas, SQL, Statistics",0,29
+CAND_0361,JOB_001,Machine Learning Engineering,Data Science,0,0.2857,0.058330168593264634,0.10380413487461171,"Machine Learning, Python","Data Visualization, NumPy, Pandas, SQL, Statistics",0,30
+CAND_0182,JOB_001,Data Engineering,Data Science,0,0.2857,0.05787067673627311,0.10343654138901849,"Python, SQL","Data Visualization, Machine Learning, NumPy, Pandas, Statistics",0,31
+CAND_0400,JOB_001,Machine Learning Engineering,Data Science,0,0.2857,0.055170051740337095,0.10127604139226967,"Machine Learning, Python","Data Visualization, NumPy, Pandas, SQL, Statistics",0,32
+CAND_0350,JOB_001,Machine Learning Engineering,Data Science,0,0.2857,0.047361397908277064,0.09502911832662166,"Machine Learning, Python","Data Visualization, NumPy, Pandas, SQL, Statistics",0,33
+CAND_0154,JOB_001,Data Engineering,Data Science,0,0.2857,0.04716733891589113,0.09487387113271291,"Python, SQL","Data Visualization, Machine Learning, NumPy, Pandas, Statistics",0,34
+CAND_0305,JOB_001,Machine Learning Engineering,Data Science,0,0.2857,0.04561129756867874,0.09362903805494299,"Machine Learning, Python","Data Visualization, NumPy, Pandas, SQL, Statistics",0,35
+CAND_0164,JOB_001,Data Engineering,Data Science,0,0.2857,0.04518603497095321,0.09328882797676258,"Python, SQL","Data Visualization, Machine Learning, NumPy, Pandas, Statistics",0,36
+CAND_0183,JOB_001,Data Engineering,Data Science,0,0.2857,0.044739405335632386,0.09293152426850591,"Python, SQL","Data Visualization, Machine Learning, NumPy, Pandas, Statistics",0,37
+CAND_0146,JOB_001,Data Engineering,Data Science,0,0.2857,0.04390651209388433,0.09226520967510747,"Python, SQL","Data Visualization, Machine Learning, NumPy, Pandas, Statistics",0,38
+CAND_0317,JOB_001,Machine Learning Engineering,Data Science,0,0.1429,0.07948951399953835,0.09217161119963069,Machine Learning,"Data Visualization, NumPy, Pandas, Python, SQL, Statistics",0,39
+CAND_0321,JOB_001,Machine Learning Engineering,Data Science,0,0.2857,0.041517511983513555,0.09035400958681085,"Machine Learning, Python","Data Visualization, NumPy, Pandas, SQL, Statistics",0,40
+CAND_0118,JOB_001,Data Engineering,Data Science,0,0.1429,0.07649368255361111,0.08977494604288888,SQL,"Data Visualization, Machine Learning, NumPy, Pandas, Python, Statistics",0,41
+CAND_0313,JOB_001,Machine Learning Engineering,Data Science,0,0.1429,0.07349602207163188,0.08737681765730551,Machine Learning,"Data Visualization, NumPy, Pandas, Python, SQL, Statistics",0,42
+CAND_0372,JOB_001,Machine Learning Engineering,Data Science,0,0.2857,0.03760960500132578,0.08722768400106062,"Machine Learning, Python","Data Visualization, NumPy, Pandas, SQL, Statistics",0,43
+CAND_0229,JOB_001,Software Engineering,Data Science,0,0.1429,0.05591301942455247,0.07331041553964199,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,44
+CAND_0235,JOB_001,Software Engineering,Data Science,0,0.1429,0.045343082175990895,0.06485446574079272,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,45
+CAND_0136,JOB_001,Data Engineering,Data Science,0,0.1429,0.043375239185993134,0.0632801913487945,SQL,"Data Visualization, Machine Learning, NumPy, Pandas, Python, Statistics",0,46
+CAND_0245,JOB_001,Software Engineering,Data Science,0,0.1429,0.04335507860911175,0.0632640628872894,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,47
+CAND_0333,JOB_001,Machine Learning Engineering,Data Science,0,0.1429,0.04269681955767668,0.06273745564614135,Machine Learning,"Data Visualization, NumPy, Pandas, Python, SQL, Statistics",0,48
+CAND_0210,JOB_001,Software Engineering,Data Science,0,0.1429,0.04145225349191624,0.061741802793532995,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,49
+CAND_0209,JOB_001,Software Engineering,Data Science,0,0.1429,0.0412389463672446,0.06157115709379568,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,50
+CAND_0189,JOB_001,Data Engineering,Data Science,0,0.1429,0.041070460385413045,0.061436368308330436,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,51
+CAND_0549,JOB_001,Cybersecurity,Data Science,0,0.1429,0.04019520293574938,0.06073616234859951,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,52
+CAND_0212,JOB_001,Software Engineering,Data Science,0,0.1429,0.04017426855437799,0.06071941484350239,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,53
+CAND_0149,JOB_001,Data Engineering,Data Science,0,0.1429,0.0383861367657907,0.05928890941263257,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,54
+CAND_0185,JOB_001,Data Engineering,Data Science,0,0.1429,0.03810493257446184,0.05906394605956947,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,55
+CAND_0249,JOB_001,Software Engineering,Data Science,0,0.1429,0.037702393760142394,0.05874191500811392,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,56
+CAND_0178,JOB_001,Data Engineering,Data Science,0,0.0,0.07143550652299495,0.05714840521839596,,"Data Visualization, Machine Learning, NumPy, Pandas, Python, SQL, Statistics",0,57
+CAND_0369,JOB_001,Machine Learning Engineering,Data Science,0,0.1429,0.03327596716051197,0.05520077372840958,Machine Learning,"Data Visualization, NumPy, Pandas, Python, SQL, Statistics",0,58
+CAND_0111,JOB_001,Data Engineering,Data Science,0,0.1429,0.027229282661194548,0.05036342612895564,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,59
+CAND_0596,JOB_001,Cybersecurity,Data Science,0,0.1429,0.025819023078640868,0.0492352184629127,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,60
+CAND_0281,JOB_001,Software Engineering,Data Science,0,0.1429,0.0248329520103963,0.04844636160831704,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,61
+CAND_0288,JOB_001,Software Engineering,Data Science,0,0.1429,0.024471755136280905,0.04815740410902473,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,62
+CAND_0576,JOB_001,Cybersecurity,Data Science,0,0.1429,0.024295532022869475,0.04801642561829558,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,63
+CAND_0585,JOB_001,Cybersecurity,Data Science,0,0.1429,0.02321940994121937,0.04715552795297549,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,64
+CAND_0560,JOB_001,Cybersecurity,Data Science,0,0.1429,0.023214300694254678,0.04715144055540374,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,65
+CAND_0599,JOB_001,Cybersecurity,Data Science,0,0.1429,0.023123285477959974,0.04707862838236798,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,66
+CAND_0236,JOB_001,Software Engineering,Data Science,0,0.1429,0.022954571723992647,0.04694365737919412,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,67
+CAND_0566,JOB_001,Cybersecurity,Data Science,0,0.1429,0.02276911925264518,0.04679529540211615,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,68
+CAND_0442,JOB_001,Web Development,Data Science,0,0.1429,0.012618921617402298,0.038675137293921844,SQL,"Data Visualization, Machine Learning, NumPy, Pandas, Python, Statistics",0,69
+CAND_0413,JOB_001,Web Development,Data Science,0,0.1429,0.012110597128207383,0.03826847770256591,SQL,"Data Visualization, Machine Learning, NumPy, Pandas, Python, Statistics",0,70
+CAND_0495,JOB_001,Web Development,Data Science,0,0.1429,0.01188924549905342,0.038091396399242736,SQL,"Data Visualization, Machine Learning, NumPy, Pandas, Python, Statistics",0,71
+CAND_0401,JOB_001,Web Development,Data Science,0,0.1429,0.011791479190899902,0.03801318335271992,SQL,"Data Visualization, Machine Learning, NumPy, Pandas, Python, Statistics",0,72
+CAND_0406,JOB_001,Web Development,Data Science,0,0.1429,0.01145947080717305,0.03774757664573844,SQL,"Data Visualization, Machine Learning, NumPy, Pandas, Python, Statistics",0,73
+CAND_0465,JOB_001,Web Development,Data Science,0,0.1429,0.01124345224955767,0.03757476179964614,SQL,"Data Visualization, Machine Learning, NumPy, Pandas, Python, Statistics",0,74
+CAND_0415,JOB_001,Web Development,Data Science,0,0.1429,0.010768143848936889,0.03719451507914951,SQL,"Data Visualization, Machine Learning, NumPy, Pandas, Python, Statistics",0,75
+CAND_0538,JOB_001,Cybersecurity,Data Science,0,0.1429,0.008091747995960782,0.03505339839676863,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,76
+CAND_0590,JOB_001,Cybersecurity,Data Science,0,0.1429,0.008025229631185104,0.03500018370494808,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,77
+CAND_0587,JOB_001,Cybersecurity,Data Science,0,0.1429,0.00788206869581707,0.03488565495665366,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,78
+CAND_0557,JOB_001,Cybersecurity,Data Science,0,0.1429,0.007802346783897197,0.03482187742711776,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,79
+CAND_0524,JOB_001,Cybersecurity,Data Science,0,0.1429,0.007580757793072757,0.03464460623445821,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,80
+CAND_0573,JOB_001,Cybersecurity,Data Science,0,0.1429,0.007533976404848399,0.03460718112387872,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,81
+CAND_0529,JOB_001,Cybersecurity,Data Science,0,0.1429,0.007380585541153164,0.034484468432922535,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,82
+CAND_0507,JOB_001,Cybersecurity,Data Science,0,0.1429,0.007130942966690996,0.0342847543733528,Python,"Data Visualization, Machine Learning, NumPy, Pandas, SQL, Statistics",0,83
+CAND_0119,JOB_001,Data Engineering,Data Science,0,0.0,0.036446313057718206,0.029157050446174566,,"Data Visualization, Machine Learning, NumPy, Pandas, Python, SQL, Statistics",0,84
+CAND_0132,JOB_001,Data Engineering,Data Science,0,0.0,0.03521037774036403,0.028168302192291224,,"Data Visualization, Machine Learning, NumPy, Pandas, Python, SQL, Statistics",0,85
+CAND_0494,JOB_001,Web Development,Data Science,0,0.0,0.019562848162598886,0.01565027853007911,,"Data Visualization, Machine Learning, NumPy, Pandas, Python, SQL, Statistics",0,86
+CAND_0536,JOB_001,Cybersecurity,Data Science,0,0.0,0.004146402095366251,0.003317121676293001,,"Data Visualization, Machine Learning, NumPy, Pandas, Python, SQL, Statistics",0,87
+CAND_0438,JOB_001,Web Development,Data Science,0,0.0,0.004000440140240934,0.0032003521121927478,,"Data Visualization, Machine Learning, NumPy, Pandas, Python, SQL, Statistics",0,88
+CAND_0474,JOB_001,Web Development,Data Science,0,0.0,0.0038965878813938446,0.0031172703051150757,,"Data Visualization, Machine Learning, NumPy, Pandas, Python, SQL, Statistics",0,89
+CAND_0562,JOB_001,Cybersecurity,Data Science,0,0.0,0.0038877006199560505,0.0031101604959648406,,"Data Visualization, Machine Learning, NumPy, Pandas, Python, SQL, Statistics",0,90
+CAND_0110,JOB_002,Data Engineering,Data Engineering,1,1.0,0.1505925995209311,0.3204740796167449,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",,1,1
+CAND_0182,JOB_002,Data Engineering,Data Engineering,1,1.0,0.14912099016168756,0.3192967921293501,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",,1,2
+CAND_0146,JOB_002,Data Engineering,Data Engineering,1,1.0,0.14038943971891474,0.3123115517751318,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",,1,3
+CAND_0189,JOB_002,Data Engineering,Data Engineering,1,0.8332999999999999,0.17420791845693404,0.30602633476554725,"Airflow, Apache Spark, ETL, Kafka, Python",SQL,1,4
+CAND_0164,JOB_002,Data Engineering,Data Engineering,1,0.8332999999999999,0.1501315275438722,0.2867652220350978,"Airflow, Apache Spark, ETL, Python, SQL",Kafka,1,5
+CAND_0183,JOB_002,Data Engineering,Data Engineering,1,0.8332999999999999,0.12595301153531274,0.2674224092282502,"Apache Spark, ETL, Kafka, Python, SQL",Airflow,1,6
+CAND_0133,JOB_002,Data Engineering,Data Engineering,1,0.6667000000000001,0.15381221509566548,0.2563897720765324,"Apache Spark, ETL, Python, SQL","Airflow, Kafka",1,7
+CAND_0136,JOB_002,Data Engineering,Data Engineering,1,0.6667000000000001,0.15369593512115892,0.25629674809692715,"Apache Spark, ETL, Kafka, SQL","Airflow, Python",1,8
+CAND_0154,JOB_002,Data Engineering,Data Engineering,1,0.8332999999999999,0.09642409048771751,0.24379927239017402,"Airflow, ETL, Kafka, Python, SQL",Apache Spark,1,9
+CAND_0119,JOB_002,Data Engineering,Data Engineering,1,0.5,0.17450431551468834,0.23960345241175068,"Airflow, Apache Spark, Kafka","ETL, Python, SQL",1,10
+CAND_0159,JOB_002,Data Engineering,Data Engineering,1,0.6667000000000001,0.11444057251864488,0.22489245801491592,"Apache Spark, ETL, Python, SQL","Airflow, Kafka",1,11
+CAND_0118,JOB_002,Data Engineering,Data Engineering,1,0.6667000000000001,0.10853262933291623,0.220166103466333,"Airflow, ETL, Kafka, SQL","Apache Spark, Python",1,12
+CAND_0149,JOB_002,Data Engineering,Data Engineering,1,0.6667000000000001,0.08592716457196596,0.2020817316575728,"Airflow, ETL, Kafka, Python","Apache Spark, SQL",1,13
+CAND_0185,JOB_002,Data Engineering,Data Engineering,1,0.6667000000000001,0.08529769047369787,0.20157815237895832,"Airflow, ETL, Kafka, Python","Apache Spark, SQL",1,14
+CAND_0132,JOB_002,Data Engineering,Data Engineering,1,0.5,0.1200091500373798,0.19600732002990384,"Apache Spark, ETL, Kafka","Airflow, Python, SQL",1,15
+CAND_0111,JOB_002,Data Engineering,Data Engineering,1,0.5,0.06801676363879339,0.15441341091103472,"Airflow, ETL, Python","Apache Spark, Kafka, SQL",1,16
+CAND_0178,JOB_002,Data Engineering,Data Engineering,1,0.3333,0.08456020588532287,0.1343081647082583,"ETL, Kafka","Airflow, Apache Spark, Python, SQL",0,17
+CAND_0080,JOB_002,Data Science,Data Engineering,0,0.3333,0.06923968672540919,0.12205174938032734,"Python, SQL","Airflow, Apache Spark, ETL, Kafka",0,18
+CAND_0056,JOB_002,Data Science,Data Engineering,0,0.3333,0.045635513449586856,0.10316841075966948,"Python, SQL","Airflow, Apache Spark, ETL, Kafka",0,19
+CAND_0076,JOB_002,Data Science,Data Engineering,0,0.3333,0.044987412754290634,0.10264993020343251,"Python, SQL","Airflow, Apache Spark, ETL, Kafka",0,20
+CAND_0034,JOB_002,Data Science,Data Engineering,0,0.3333,0.04406625193266666,0.10191300154613334,"Python, SQL","Airflow, Apache Spark, ETL, Kafka",0,21
+CAND_0089,JOB_002,Data Science,Data Engineering,0,0.3333,0.04256588822945827,0.10071271058356662,"Python, SQL","Airflow, Apache Spark, ETL, Kafka",0,22
+CAND_0082,JOB_002,Data Science,Data Engineering,0,0.3333,0.04041932053314537,0.0989954564265163,"Python, SQL","Airflow, Apache Spark, ETL, Kafka",0,23
+CAND_0012,JOB_002,Data Science,Data Engineering,0,0.3333,0.040345946822544956,0.09893675745803596,"Python, SQL","Airflow, Apache Spark, ETL, Kafka",0,24
+CAND_0087,JOB_002,Data Science,Data Engineering,0,0.3333,0.040144927847693926,0.09877594227815514,"Python, SQL","Airflow, Apache Spark, ETL, Kafka",0,25
+CAND_0077,JOB_002,Data Science,Data Engineering,0,0.3333,0.03516736471822356,0.09479389177457884,"Python, SQL","Airflow, Apache Spark, ETL, Kafka",0,26
+CAND_0090,JOB_002,Data Science,Data Engineering,0,0.3333,0.034434035629373604,0.09420722850349889,"Python, SQL","Airflow, Apache Spark, ETL, Kafka",0,27
+CAND_0071,JOB_002,Data Science,Data Engineering,0,0.16670000000000001,0.046810660975374896,0.07078852878029993,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,28
+CAND_0073,JOB_002,Data Science,Data Engineering,0,0.16670000000000001,0.03679442990002959,0.06277554392002367,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,29
+CAND_0210,JOB_002,Software Engineering,Data Engineering,0,0.16670000000000001,0.03668797590182522,0.06269038072146019,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,30
+CAND_0229,JOB_002,Software Engineering,Data Engineering,0,0.16670000000000001,0.036514730134438705,0.06255178410755097,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,31
+CAND_0030,JOB_002,Data Science,Data Engineering,0,0.16670000000000001,0.03631770987563016,0.06239416790050413,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,32
+CAND_0023,JOB_002,Data Science,Data Engineering,0,0.16670000000000001,0.036315909495753904,0.06239272759660312,SQL,"Airflow, Apache Spark, ETL, Kafka, Python",0,33
+CAND_0212,JOB_002,Software Engineering,Data Engineering,0,0.16670000000000001,0.035556875017275176,0.06178550001382015,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,34
+CAND_0249,JOB_002,Software Engineering,Data Engineering,0,0.16670000000000001,0.033369102936296996,0.0600352823490376,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,35
+CAND_0016,JOB_002,Data Science,Data Engineering,0,0.16670000000000001,0.030466420915230833,0.05771313673218467,SQL,"Airflow, Apache Spark, ETL, Kafka, Python",0,36
+CAND_0083,JOB_002,Data Science,Data Engineering,0,0.16670000000000001,0.02884339789400118,0.056414718315200944,SQL,"Airflow, Apache Spark, ETL, Kafka, Python",0,37
+CAND_0245,JOB_002,Software Engineering,Data Engineering,0,0.16670000000000001,0.02730255988650364,0.05518204790920291,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,38
+CAND_0011,JOB_002,Data Science,Data Engineering,0,0.16670000000000001,0.0263361152298996,0.054408892183919685,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,39
+CAND_0209,JOB_002,Software Engineering,Data Engineering,0,0.16670000000000001,0.025969940292332343,0.05411595223386588,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,40
+CAND_0596,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.025856453789943324,0.05402516303195466,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,41
+CAND_0091,JOB_002,Data Science,Data Engineering,0,0.16670000000000001,0.02567947756723255,0.053883582053786044,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,42
+CAND_0549,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.02531265010952654,0.053590120087621235,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,43
+CAND_0235,JOB_002,Software Engineering,Data Engineering,0,0.16670000000000001,0.02491043171620643,0.05326834537296515,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,44
+CAND_0281,JOB_002,Software Engineering,Data Engineering,0,0.16670000000000001,0.02486895318110898,0.053235162544887187,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,45
+CAND_0288,JOB_002,Software Engineering,Data Engineering,0,0.16670000000000001,0.024507232667664667,0.052945786134131735,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,46
+CAND_0585,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.023253071905402753,0.05194245752432221,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,47
+CAND_0599,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.02315680808725675,0.0518654464698054,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,48
+CAND_0236,JOB_002,Software Engineering,Data Engineering,0,0.16670000000000001,0.022987849743252145,0.05173027979460172,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,49
+CAND_0566,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.022802128415182477,0.05158170273214598,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,50
+CAND_0400,JOB_002,Machine Learning Engineering,Data Engineering,0,0.16670000000000001,0.021841973603977292,0.05081357888318183,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,51
+CAND_0442,JOB_002,Web Development,Data Engineering,0,0.16670000000000001,0.01783227450911217,0.04760581960728974,SQL,"Airflow, Apache Spark, ETL, Kafka, Python",0,52
+CAND_0413,JOB_002,Web Development,Data Engineering,0,0.16670000000000001,0.017113941983888516,0.04703115358711082,SQL,"Airflow, Apache Spark, ETL, Kafka, Python",0,53
+CAND_0495,JOB_002,Web Development,Data Engineering,0,0.16670000000000001,0.016801141640579532,0.04678091331246363,SQL,"Airflow, Apache Spark, ETL, Kafka, Python",0,54
+CAND_0401,JOB_002,Web Development,Data Engineering,0,0.16670000000000001,0.016662984379793338,0.046670387503834676,SQL,"Airflow, Apache Spark, ETL, Kafka, Python",0,55
+CAND_0406,JOB_002,Web Development,Data Engineering,0,0.16670000000000001,0.016193810799241162,0.04629504863939293,SQL,"Airflow, Apache Spark, ETL, Kafka, Python",0,56
+CAND_0465,JOB_002,Web Development,Data Engineering,0,0.16670000000000001,0.015888546820649867,0.046050837456519896,SQL,"Airflow, Apache Spark, ETL, Kafka, Python",0,57
+CAND_0415,JOB_002,Web Development,Data Engineering,0,0.16670000000000001,0.015216870576566687,0.045513496461253355,SQL,"Airflow, Apache Spark, ETL, Kafka, Python",0,58
+CAND_0576,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.013926301953648912,0.044481041562919134,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,59
+CAND_0350,JOB_002,Machine Learning Engineering,Data Engineering,0,0.16670000000000001,0.013497385961055859,0.044137908768844686,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,60
+CAND_0372,JOB_002,Machine Learning Engineering,Data Engineering,0,0.16670000000000001,0.013410257731026503,0.044068206184821206,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,61
+CAND_0560,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.013306535572329869,0.0439852284578639,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,62
+CAND_0383,JOB_002,Machine Learning Engineering,Data Engineering,0,0.16670000000000001,0.01302544807218165,0.04376035845774532,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,63
+CAND_0305,JOB_002,Machine Learning Engineering,Data Engineering,0,0.16670000000000001,0.012998629995282195,0.04373890399622576,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,64
+CAND_0538,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.012725886117928124,0.0435207088943425,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,65
+CAND_0354,JOB_002,Machine Learning Engineering,Data Engineering,0,0.16670000000000001,0.012647669625301804,0.04345813570024144,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,66
+CAND_0361,JOB_002,Machine Learning Engineering,Data Engineering,0,0.16670000000000001,0.012631974185301003,0.0434455793482408,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,67
+CAND_0590,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.012621272734601226,0.04343701818768098,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,68
+CAND_0587,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.012396123636910703,0.043256898909528566,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,69
+CAND_0557,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.012270745044707609,0.04315659603576609,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,70
+CAND_0365,JOB_002,Machine Learning Engineering,Data Engineering,0,0.16670000000000001,0.012163568423339068,0.043070854738671255,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,71
+CAND_0357,JOB_002,Machine Learning Engineering,Data Engineering,0,0.16670000000000001,0.012036827015106309,0.04296946161208505,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,72
+CAND_0301,JOB_002,Machine Learning Engineering,Data Engineering,0,0.16670000000000001,0.011952346205702204,0.04290187696456177,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,73
+CAND_0524,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.011922252201921836,0.04287780176153747,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,74
+CAND_0573,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.011848679147091291,0.04281894331767304,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,75
+CAND_0321,JOB_002,Machine Learning Engineering,Data Engineering,0,0.16670000000000001,0.011831954041337755,0.04280556323307021,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,76
+CAND_0529,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.011607441448649546,0.042625953158919636,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,77
+CAND_0507,JOB_002,Cybersecurity,Data Engineering,0,0.16670000000000001,0.011214828755523439,0.042311863004418755,Python,"Airflow, Apache Spark, ETL, Kafka, SQL",0,78
+CAND_0025,JOB_002,Data Science,Data Engineering,0,0.0,0.04466804359602006,0.035734434876816046,,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",0,79
+CAND_0031,JOB_002,Data Science,Data Engineering,0,0.0,0.0340207019730058,0.027216561578404644,,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",0,80
+CAND_0040,JOB_002,Data Science,Data Engineering,0,0.0,0.03252840397750702,0.026022723182005617,,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",0,81
+CAND_0317,JOB_002,Machine Learning Engineering,Data Engineering,0,0.0,0.01847865409736974,0.014782923277895793,,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",0,82
+CAND_0494,JOB_002,Web Development,Data Engineering,0,0.0,0.008994037042196788,0.00719522963375743,,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",0,83
+CAND_0313,JOB_002,Machine Learning Engineering,Data Engineering,0,0.0,0.008948802512943315,0.007159042010354652,,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",0,84
+CAND_0536,JOB_002,Cybersecurity,Data Engineering,0,0.0,0.008765940782985922,0.007012752626388738,,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",0,85
+CAND_0369,JOB_002,Machine Learning Engineering,Data Engineering,0,0.0,0.008751531894879434,0.007001225515903548,,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",0,86
+CAND_0333,JOB_002,Machine Learning Engineering,Data Engineering,0,0.0,0.008742798858810958,0.006994239087048767,,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",0,87
+CAND_0438,JOB_002,Web Development,Data Engineering,0,0.0,0.008457361483205217,0.0067658891865641745,,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",0,88
+CAND_0474,JOB_002,Web Development,Data Engineering,0,0.0,0.008237806618458677,0.0065902452947669415,,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",0,89
+CAND_0562,JOB_002,Cybersecurity,Data Engineering,0,0.0,0.008219017990222722,0.006575214392178178,,"Airflow, Apache Spark, ETL, Kafka, Python, SQL",0,90
+CAND_0209,JOB_003,Software Engineering,Software Engineering,1,1.0,0.24181516665879593,0.39345213332703677,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",,1,1
+CAND_0229,JOB_003,Software Engineering,Software Engineering,1,1.0,0.20898645300262597,0.3671891624021008,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",,1,2
+CAND_0236,JOB_003,Software Engineering,Software Engineering,1,1.0,0.20257355075500463,0.36205884060400373,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",,1,3
+CAND_0249,JOB_003,Software Engineering,Software Engineering,1,1.0,0.15716147433964006,0.3257291794717121,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",,1,4
+CAND_0235,JOB_003,Software Engineering,Software Engineering,1,0.8571,0.1915705019294541,0.3246764015435633,"Algorithms, Data Structures, Git, Java, Python, Testing",C++,1,5
+CAND_0281,JOB_003,Software Engineering,Software Engineering,1,1.0,0.15363311072699323,0.3229064885815946,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",,1,6
+CAND_0288,JOB_003,Software Engineering,Software Engineering,1,1.0,0.14135742718745237,0.3130859417499619,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",,1,7
+CAND_0210,JOB_003,Software Engineering,Software Engineering,1,0.8571,0.14249590034720636,0.2854167202777651,"Algorithms, C++, Data Structures, Git, Python, Testing",Java,1,8
+CAND_0245,JOB_003,Software Engineering,Software Engineering,1,0.7143,0.15722174214522777,0.2686373937161822,"Algorithms, Data Structures, Git, Python, Testing","C++, Java",1,9
+CAND_0212,JOB_003,Software Engineering,Software Engineering,1,0.7143,0.13737606251728995,0.252760850013832,"C++, Data Structures, Git, Java, Python","Algorithms, Testing",1,10
+CAND_0587,JOB_003,Cybersecurity,Software Engineering,0,0.4286,0.05185952200535418,0.12720761760428334,"Git, Python, Testing","Algorithms, C++, Data Structures, Java",0,11
+CAND_0110,JOB_003,Data Engineering,Software Engineering,0,0.4286,0.04340913516874965,0.12044730813499972,"Git, Python, Testing","Algorithms, C++, Data Structures, Java",0,12
+CAND_0087,JOB_003,Data Science,Software Engineering,0,0.4286,0.03772326228096017,0.11589860982476814,"Git, Python, Testing","Algorithms, C++, Data Structures, Java",0,13
+CAND_0549,JOB_003,Cybersecurity,Software Engineering,0,0.4286,0.03668937534714942,0.11507150027771954,"Git, Python, Testing","Algorithms, C++, Data Structures, Java",0,14
+CAND_0599,JOB_003,Cybersecurity,Software Engineering,0,0.4286,0.033564593990714306,0.11257167519257145,"Git, Python, Testing","Algorithms, C++, Data Structures, Java",0,15
+CAND_0566,JOB_003,Cybersecurity,Software Engineering,0,0.4286,0.03305050417552583,0.11216040334042067,"Git, Python, Testing","Algorithms, C++, Data Structures, Java",0,16
+CAND_0538,JOB_003,Cybersecurity,Software Engineering,0,0.4286,0.028503382273514274,0.10852270581881143,"Git, Python, Testing","Algorithms, C++, Data Structures, Java",0,17
+CAND_0354,JOB_003,Machine Learning Engineering,Software Engineering,0,0.4286,0.028328193326453,0.10838255466116241,"Git, Python, Testing","Algorithms, C++, Data Structures, Java",0,18
+CAND_0590,JOB_003,Cybersecurity,Software Engineering,0,0.4286,0.028269069689835606,0.10833525575186849,"Git, Python, Testing","Algorithms, C++, Data Structures, Java",0,19
+CAND_0529,JOB_003,Cybersecurity,Software Engineering,0,0.4286,0.025998294952694227,0.10651863596215538,"Git, Python, Testing","Algorithms, C++, Data Structures, Java",0,20
+CAND_0111,JOB_003,Data Engineering,Software Engineering,0,0.2857,0.05723866605915594,0.10293093284732475,"Git, Python","Algorithms, C++, Data Structures, Java, Testing",0,21
+CAND_0576,JOB_003,Cybersecurity,Software Engineering,0,0.2857,0.04752760553228172,0.09516208442582538,"Python, Testing","Algorithms, C++, Data Structures, Git, Java",0,22
+CAND_0361,JOB_003,Machine Learning Engineering,Software Engineering,0,0.2857,0.0431103309529811,0.09162826476238489,"Python, Testing","Algorithms, C++, Data Structures, Git, Java",0,23
+CAND_0494,JOB_003,Web Development,Software Engineering,0,0.2857,0.03624885944448564,0.08613908755558852,"Git, Testing","Algorithms, C++, Data Structures, Java, Python",0,24
+CAND_0415,JOB_003,Web Development,Software Engineering,0,0.1429,0.06952610179224471,0.08420088143379577,Git,"Algorithms, C++, Data Structures, Java, Python, Testing",0,25
+CAND_0056,JOB_003,Data Science,Software Engineering,0,0.2857,0.03325107642518807,0.08374086114015046,"Git, Python","Algorithms, C++, Data Structures, Java, Testing",0,26
+CAND_0034,JOB_003,Data Science,Software Engineering,0,0.2857,0.03210767667604616,0.08282614134083693,"Git, Python","Algorithms, C++, Data Structures, Java, Testing",0,27
+CAND_0089,JOB_003,Data Science,Software Engineering,0,0.2857,0.031014477446107133,0.0819515819568857,"Git, Python","Algorithms, C++, Data Structures, Java, Testing",0,28
+CAND_0012,JOB_003,Data Science,Software Engineering,0,0.2857,0.029396977481693294,0.08065758198535464,"Git, Python","Algorithms, C++, Data Structures, Java, Testing",0,29
+CAND_0146,JOB_003,Data Engineering,Software Engineering,0,0.2857,0.02925898359459055,0.08054718687567244,"Git, Python","Algorithms, C++, Data Structures, Java, Testing",0,30
+CAND_0560,JOB_003,Cybersecurity,Software Engineering,0,0.2857,0.02915195254778598,0.0804615620382288,"Python, Testing","Algorithms, C++, Data Structures, Git, Java",0,31
+CAND_0585,JOB_003,Cybersecurity,Software Engineering,0,0.2857,0.024782547748532904,0.07696603819882633,"Git, Python","Algorithms, C++, Data Structures, Java, Testing",0,32
+CAND_0383,JOB_003,Machine Learning Engineering,Software Engineering,0,0.2857,0.019135198243941248,0.072448158595153,"Python, Testing","Algorithms, C++, Data Structures, Git, Java",0,33
+CAND_0357,JOB_003,Machine Learning Engineering,Software Engineering,0,0.2857,0.01827260728373441,0.07175808582698753,"Git, Python","Algorithms, C++, Data Structures, Java, Testing",0,34
+CAND_0557,JOB_003,Cybersecurity,Software Engineering,0,0.2857,0.018026492273444862,0.07156119381875589,"Python, Testing","Algorithms, C++, Data Structures, Git, Java",0,35
+CAND_0524,JOB_003,Cybersecurity,Software Engineering,0,0.2857,0.017514534481563426,0.07115162758525075,"Python, Testing","Algorithms, C++, Data Structures, Git, Java",0,36
+CAND_0573,JOB_003,Cybersecurity,Software Engineering,0,0.2857,0.0174064510604179,0.07106516084833432,"Python, Testing","Algorithms, C++, Data Structures, Git, Java",0,37
+CAND_0507,JOB_003,Cybersecurity,Software Engineering,0,0.2857,0.016475285174036288,0.07032022813922903,"Python, Testing","Algorithms, C++, Data Structures, Git, Java",0,38
+CAND_0132,JOB_003,Data Engineering,Software Engineering,0,0.1429,0.05105534761189967,0.06942427808951973,Git,"Algorithms, C++, Data Structures, Java, Python, Testing",0,39
+CAND_0465,JOB_003,Web Development,Software Engineering,0,0.1429,0.0489989581716368,0.06777916653730945,Git,"Algorithms, C++, Data Structures, Java, Python, Testing",0,40
+CAND_0073,JOB_003,Data Science,Software Engineering,0,0.1429,0.04881485019087836,0.06763188015270269,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,41
+CAND_0159,JOB_003,Data Engineering,Software Engineering,0,0.1429,0.046019007351930145,0.06539520588154413,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,42
+CAND_0149,JOB_003,Data Engineering,Software Engineering,0,0.1429,0.04507335604133226,0.06463868483306581,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,43
+CAND_0562,JOB_003,Cybersecurity,Software Engineering,0,0.1429,0.03820088146386687,0.059140705171093495,Testing,"Algorithms, C++, Data Structures, Git, Java, Python",0,44
+CAND_0372,JOB_003,Machine Learning Engineering,Software Engineering,0,0.1429,0.0360877733927928,0.057450218714234245,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,45
+CAND_0178,JOB_003,Data Engineering,Software Engineering,0,0.1429,0.03532918605700365,0.05684334884560292,Testing,"Algorithms, C++, Data Structures, Git, Java, Python",0,46
+CAND_0025,JOB_003,Data Science,Software Engineering,0,0.1429,0.03515753826391956,0.056706030611135654,Git,"Algorithms, C++, Data Structures, Java, Python, Testing",0,47
+CAND_0305,JOB_003,Machine Learning Engineering,Software Engineering,0,0.1429,0.034980059525716214,0.056564047620572974,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,48
+CAND_0118,JOB_003,Data Engineering,Software Engineering,0,0.1429,0.033773227129749166,0.05559858170379933,Testing,"Algorithms, C++, Data Structures, Git, Java, Python",0,49
+CAND_0071,JOB_003,Data Science,Software Engineering,0,0.1429,0.02836513603023231,0.05127210882418585,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,50
+CAND_0080,JOB_003,Data Science,Software Engineering,0,0.1429,0.0278650130486632,0.05087201043893056,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,51
+CAND_0442,JOB_003,Web Development,Software Engineering,0,0.1429,0.027721432878883116,0.050757146303106494,Git,"Algorithms, C++, Data Structures, Java, Python, Testing",0,52
+CAND_0438,JOB_003,Web Development,Software Engineering,0,0.1429,0.026416733867697086,0.04971338709415767,Git,"Algorithms, C++, Data Structures, Java, Python, Testing",0,53
+CAND_0133,JOB_003,Data Engineering,Software Engineering,0,0.1429,0.02570316420008327,0.04914253136006662,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,54
+CAND_0182,JOB_003,Data Engineering,Software Engineering,0,0.1429,0.025646984365059553,0.049097587492047644,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,55
+CAND_0406,JOB_003,Web Development,Software Engineering,0,0.1429,0.025174334260898885,0.04871946740871911,Git,"Algorithms, C++, Data Structures, Java, Python, Testing",0,56
+CAND_0474,JOB_003,Web Development,Software Engineering,0,0.1429,0.02407366219917889,0.04783892975934312,Git,"Algorithms, C++, Data Structures, Java, Python, Testing",0,57
+CAND_0189,JOB_003,Data Engineering,Software Engineering,0,0.1429,0.022646616423601097,0.04669729313888088,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,58
+CAND_0076,JOB_003,Data Science,Software Engineering,0,0.1429,0.022639513960015022,0.046691611168012015,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,59
+CAND_0030,JOB_003,Data Science,Software Engineering,0,0.1429,0.02262645943273341,0.04668116754618673,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,60
+CAND_0154,JOB_003,Data Engineering,Software Engineering,0,0.1429,0.021709258276802344,0.04594740662144188,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,61
+CAND_0185,JOB_003,Data Engineering,Software Engineering,0,0.1429,0.02101139806476365,0.04538911845181092,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,62
+CAND_0164,JOB_003,Data Engineering,Software Engineering,0,0.1429,0.02079734253056521,0.04521787402445217,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,63
+CAND_0083,JOB_003,Data Science,Software Engineering,0,0.1429,0.020687034417166603,0.045129627533733285,Testing,"Algorithms, C++, Data Structures, Git, Java, Python",0,64
+CAND_0183,JOB_003,Data Engineering,Software Engineering,0,0.1429,0.020591776595956436,0.04505342127676515,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,65
+CAND_0082,JOB_003,Data Science,Software Engineering,0,0.1429,0.020340662319532746,0.0448525298556262,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,66
+CAND_0011,JOB_003,Data Science,Software Engineering,0,0.1429,0.01727797076191072,0.04240237660952858,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,67
+CAND_0077,JOB_003,Data Science,Software Engineering,0,0.1429,0.017096707573074722,0.04225736605845978,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,68
+CAND_0596,JOB_003,Cybersecurity,Software Engineering,0,0.1429,0.016963285917056623,0.0421506287336453,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,69
+CAND_0091,JOB_003,Data Science,Software Engineering,0,0.1429,0.016847179575067407,0.04205774366005393,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,70
+CAND_0090,JOB_003,Data Science,Software Engineering,0,0.1429,0.016740197692753773,0.04197215815420302,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,71
+CAND_0313,JOB_003,Machine Learning Engineering,Software Engineering,0,0.1429,0.015563217950420503,0.04103057436033641,Git,"Algorithms, C++, Data Structures, Java, Python, Testing",0,72
+CAND_0333,JOB_003,Machine Learning Engineering,Software Engineering,0,0.1429,0.015204948811817016,0.04074395904945362,Git,"Algorithms, C++, Data Structures, Java, Python, Testing",0,73
+CAND_0495,JOB_003,Web Development,Software Engineering,0,0.1429,0.014542463240837366,0.040213970592669894,Git,"Algorithms, C++, Data Structures, Java, Python, Testing",0,74
+CAND_0401,JOB_003,Web Development,Software Engineering,0,0.1429,0.014422879290566668,0.04011830343245334,Git,"Algorithms, C++, Data Structures, Java, Python, Testing",0,75
+CAND_0400,JOB_003,Machine Learning Engineering,Software Engineering,0,0.1429,0.014329561441297812,0.04004364915303825,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,76
+CAND_0350,JOB_003,Machine Learning Engineering,Software Engineering,0,0.1429,0.010086941566097265,0.03664955325287782,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,77
+CAND_0365,JOB_003,Machine Learning Engineering,Software Engineering,0,0.1429,0.009090145623415893,0.03585211649873272,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,78
+CAND_0301,JOB_003,Machine Learning Engineering,Software Engineering,0,0.1429,0.008932293860644055,0.03572583508851525,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,79
+CAND_0321,JOB_003,Machine Learning Engineering,Software Engineering,0,0.1429,0.008842321718596398,0.03565385737487712,Python,"Algorithms, C++, Data Structures, Git, Java, Testing",0,80
+CAND_0040,JOB_003,Data Science,Software Engineering,0,0.0,0.04419692138441356,0.03535753710753085,,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",0,81
+CAND_0413,JOB_003,Web Development,Software Engineering,0,0.0,0.041942652421379976,0.033554121937103984,,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",0,82
+CAND_0023,JOB_003,Data Science,Software Engineering,0,0.0,0.03878017182224557,0.03102413745779646,,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",0,83
+CAND_0031,JOB_003,Data Science,Software Engineering,0,0.0,0.018827367459196366,0.015061893967357094,,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",0,84
+CAND_0119,JOB_003,Data Engineering,Software Engineering,0,0.0,0.01742882143980066,0.013943057151840528,,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",0,85
+CAND_0136,JOB_003,Data Engineering,Software Engineering,0,0.0,0.016984146584144846,0.013587317267315878,,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",0,86
+CAND_0016,JOB_003,Data Science,Software Engineering,0,0.0,0.011810344890378662,0.00944827591230293,,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",0,87
+CAND_0317,JOB_003,Machine Learning Engineering,Software Engineering,0,0.0,0.010236197622060263,0.00818895809764821,,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",0,88
+CAND_0536,JOB_003,Cybersecurity,Software Engineering,0,0.0,0.00487334252452269,0.003898674019618152,,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",0,89
+CAND_0369,JOB_003,Machine Learning Engineering,Software Engineering,0,0.0,0.0048653320383833425,0.003892265630706674,,"Algorithms, C++, Data Structures, Git, Java, Python, Testing",0,90
+CAND_0357,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,1.0,0.19242509795526552,0.35394007836421243,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",,1,1
+CAND_0350,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,1.0,0.18261376122980055,0.3460910089838405,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",,1,2
+CAND_0305,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,1.0,0.14921814713529014,0.3193745177082321,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",,1,3
+CAND_0365,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,1.0,0.14533822070037247,0.316270576560298,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",,1,4
+CAND_0361,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,1.0,0.1450091112121475,0.316007288969718,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",,1,5
+CAND_0321,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,1.0,0.11230714427353505,0.2898457154188281,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",,1,6
+CAND_0400,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,1.0,0.11021102493407797,0.2881688199472624,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",,1,7
+CAND_0333,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,0.8332999999999999,0.1497129925944708,0.28643039407557663,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",Python,1,8
+CAND_0354,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,0.8332999999999999,0.13319919478076467,0.27321935582461176,"Docker, Machine Learning, PyTorch, Python, TensorFlow",MLOps,1,9
+CAND_0372,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,0.8332999999999999,0.13141385528540594,0.27179108422832476,"MLOps, Machine Learning, PyTorch, Python, TensorFlow",Docker,1,10
+CAND_0317,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,0.6667000000000001,0.12204331598612417,0.23097465278889934,"Docker, MLOps, Machine Learning, TensorFlow","PyTorch, Python",1,11
+CAND_0369,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,0.6667000000000001,0.12010267484047565,0.22942213987238053,"Docker, Machine Learning, PyTorch, TensorFlow","MLOps, Python",1,12
+CAND_0301,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,0.6667000000000001,0.1148721500138765,0.2252377200111012,"MLOps, Machine Learning, Python, TensorFlow","Docker, PyTorch",1,13
+CAND_0313,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,0.5,0.1195812039389425,0.195664963151154,"Docker, MLOps, Machine Learning","PyTorch, Python, TensorFlow",1,14
+CAND_0383,JOB_004,Machine Learning Engineering,Machine Learning Engineering,1,0.5,0.07472591629598388,0.1597807330367871,"MLOps, Machine Learning, Python","Docker, PyTorch, TensorFlow",1,15
+CAND_0011,JOB_004,Data Science,Machine Learning Engineering,0,0.3333,0.06047785736395675,0.1150422858911654,"Machine Learning, Python","Docker, MLOps, PyTorch, TensorFlow",0,16
+CAND_0091,JOB_004,Data Science,Machine Learning Engineering,0,0.3333,0.058969964550004667,0.11383597164000372,"Machine Learning, Python","Docker, MLOps, PyTorch, TensorFlow",0,17
+CAND_0034,JOB_004,Data Science,Machine Learning Engineering,0,0.3333,0.05566514832588712,0.11119211866070969,"Machine Learning, Python","Docker, MLOps, PyTorch, TensorFlow",0,18
+CAND_0089,JOB_004,Data Science,Machine Learning Engineering,0,0.3333,0.05376986646235382,0.10967589316988305,"Machine Learning, Python","Docker, MLOps, PyTorch, TensorFlow",0,19
+CAND_0082,JOB_004,Data Science,Machine Learning Engineering,0,0.3333,0.051058290052601644,0.10750663204208132,"Machine Learning, Python","Docker, MLOps, PyTorch, TensorFlow",0,20
+CAND_0012,JOB_004,Data Science,Machine Learning Engineering,0,0.3333,0.0509656032842776,0.10743248262742208,"Machine Learning, Python","Docker, MLOps, PyTorch, TensorFlow",0,21
+CAND_0087,JOB_004,Data Science,Machine Learning Engineering,0,0.3333,0.05071167310958294,0.10722933848766636,"Machine Learning, Python","Docker, MLOps, PyTorch, TensorFlow",0,22
+CAND_0077,JOB_004,Data Science,Machine Learning Engineering,0,0.3333,0.048788871845186266,0.10569109747614902,"Machine Learning, Python","Docker, MLOps, PyTorch, TensorFlow",0,23
+CAND_0056,JOB_004,Data Science,Machine Learning Engineering,0,0.3333,0.046998590077163845,0.10425887206173107,"Machine Learning, Python","Docker, MLOps, PyTorch, TensorFlow",0,24
+CAND_0076,JOB_004,Data Science,Machine Learning Engineering,0,0.3333,0.04633113141165325,0.1037249051293226,"Machine Learning, Python","Docker, MLOps, PyTorch, TensorFlow",0,25
+CAND_0080,JOB_004,Data Science,Machine Learning Engineering,0,0.3333,0.04445106780263908,0.10222085424211126,"Machine Learning, Python","Docker, MLOps, PyTorch, TensorFlow",0,26
+CAND_0245,JOB_004,Software Engineering,Machine Learning Engineering,0,0.3333,0.028259788971607133,0.0892678311772857,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,27
+CAND_0111,JOB_004,Data Engineering,Machine Learning Engineering,0,0.3333,0.02822480185840287,0.08923984148672229,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,28
+CAND_0209,JOB_004,Software Engineering,Machine Learning Engineering,0,0.3333,0.02688044766928018,0.08816435813542414,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,29
+CAND_0281,JOB_004,Software Engineering,Machine Learning Engineering,0,0.3333,0.025740859896083438,0.08725268791686674,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,30
+CAND_0229,JOB_004,Software Engineering,Machine Learning Engineering,0,0.3333,0.025738799163610278,0.08725103933088822,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,31
+CAND_0189,JOB_004,Data Engineering,Machine Learning Engineering,0,0.3333,0.025622727852924996,0.08715818228234,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,32
+CAND_0288,JOB_004,Software Engineering,Machine Learning Engineering,0,0.3333,0.02536645744374449,0.0869531659549956,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,33
+CAND_0212,JOB_004,Software Engineering,Machine Learning Engineering,0,0.3333,0.02506361847905536,0.08671089478324429,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,34
+CAND_0154,JOB_004,Data Engineering,Machine Learning Engineering,0,0.3333,0.024562186523178424,0.08630974921854273,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,35
+CAND_0159,JOB_004,Data Engineering,Machine Learning Engineering,0,0.3333,0.02445048903202037,0.0862203912256163,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,36
+CAND_0149,JOB_004,Data Engineering,Machine Learning Engineering,0,0.3333,0.023948052357950746,0.08581844188636059,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,37
+CAND_0185,JOB_004,Data Engineering,Machine Learning Engineering,0,0.3333,0.023772616816252257,0.0856780934530018,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,38
+CAND_0164,JOB_004,Data Engineering,Machine Learning Engineering,0,0.3333,0.02353043111417699,0.08548434489134159,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,39
+CAND_0249,JOB_004,Software Engineering,Machine Learning Engineering,0,0.3333,0.02352148394866917,0.08547718715893533,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,40
+CAND_0183,JOB_004,Data Engineering,Machine Learning Engineering,0,0.3333,0.023297850674795166,0.08529828053983612,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,41
+CAND_0146,JOB_004,Data Engineering,Machine Learning Engineering,0,0.3333,0.02286412514293528,0.08495130011434822,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,42
+CAND_0110,JOB_004,Data Engineering,Machine Learning Engineering,0,0.3333,0.022842326678781503,0.0849338613430252,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,43
+CAND_0182,JOB_004,Data Engineering,Machine Learning Engineering,0,0.3333,0.022619108659872687,0.08475528692789815,"Docker, Python","MLOps, Machine Learning, PyTorch, TensorFlow",0,44
+CAND_0083,JOB_004,Data Science,Machine Learning Engineering,0,0.16670000000000001,0.052005170758869054,0.07494413660709526,Machine Learning,"Docker, MLOps, PyTorch, Python, TensorFlow",0,45
+CAND_0023,JOB_004,Data Science,Machine Learning Engineering,0,0.16670000000000001,0.04669181291682399,0.0706934503334592,Machine Learning,"Docker, MLOps, PyTorch, Python, TensorFlow",0,46
+CAND_0025,JOB_004,Data Science,Machine Learning Engineering,0,0.16670000000000001,0.04271277485461164,0.06751021988368931,Machine Learning,"Docker, MLOps, PyTorch, Python, TensorFlow",0,47
+CAND_0040,JOB_004,Data Science,Machine Learning Engineering,0,0.16670000000000001,0.042459533055317286,0.06730762644425384,Machine Learning,"Docker, MLOps, PyTorch, Python, TensorFlow",0,48
+CAND_0090,JOB_004,Data Science,Machine Learning Engineering,0,0.16670000000000001,0.025270399458363256,0.05355631956669061,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,49
+CAND_0073,JOB_004,Data Science,Machine Learning Engineering,0,0.16670000000000001,0.02481585618549018,0.05319268494839215,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,50
+CAND_0071,JOB_004,Data Science,Machine Learning Engineering,0,0.16670000000000001,0.023935970998887793,0.05248877679911024,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,51
+CAND_0119,JOB_004,Data Engineering,Machine Learning Engineering,0,0.16670000000000001,0.02056133376064402,0.04978906700851522,Docker,"MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,52
+CAND_0136,JOB_004,Data Engineering,Machine Learning Engineering,0,0.16670000000000001,0.02003673672155645,0.049369389377245165,Docker,"MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,53
+CAND_0132,JOB_004,Data Engineering,Machine Learning Engineering,0,0.16670000000000001,0.019864075891886695,0.04923126071350936,Docker,"MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,54
+CAND_0133,JOB_004,Data Engineering,Machine Learning Engineering,0,0.16670000000000001,0.015906814415924436,0.046065451532739554,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,55
+CAND_0576,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.014831793982463579,0.045205435185970866,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,56
+CAND_0596,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.014638921815864955,0.045051137452691965,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,57
+CAND_0549,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.014331041252448436,0.044804833001958755,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,58
+CAND_0560,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.014171730218545803,0.044677384174836646,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,59
+CAND_0210,JOB_004,Software Engineering,Machine Learning Engineering,0,0.16670000000000001,0.014145507132272517,0.04465640570581802,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,60
+CAND_0235,JOB_004,Software Engineering,Machine Learning Engineering,0,0.16670000000000001,0.01410332079006214,0.044622656632049715,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,61
+CAND_0030,JOB_004,Data Science,Machine Learning Engineering,0,0.16670000000000001,0.014002746443364637,0.04454219715469171,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,62
+CAND_0538,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.013553326775020004,0.044182661420016006,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,63
+CAND_0590,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.013441911400394548,0.04409352912031564,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,64
+CAND_0587,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.013202123045711597,0.043901698436569284,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,65
+CAND_0585,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.013164987912390094,0.043871990329912076,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,66
+CAND_0599,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.013110487070202523,0.04382838965616202,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,67
+CAND_0557,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.013068592302549708,0.04379487384203977,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,68
+CAND_0236,JOB_004,Software Engineering,Machine Learning Engineering,0,0.16670000000000001,0.013014829405461833,0.043751863524369466,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,69
+CAND_0566,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.012909681188957065,0.043667744951165655,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,70
+CAND_0524,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.012697440358137978,0.043497952286510384,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,71
+CAND_0573,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.012619083562806454,0.043435266850245166,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,72
+CAND_0529,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.01236216052207386,0.04322972841765909,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,73
+CAND_0507,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.16670000000000001,0.011944020042373805,0.04289521603389905,Python,"Docker, MLOps, Machine Learning, PyTorch, TensorFlow",0,74
+CAND_0031,JOB_004,Data Science,Machine Learning Engineering,0,0.0,0.02102600064253455,0.01682080051402764,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,75
+CAND_0016,JOB_004,Data Science,Machine Learning Engineering,0,0.0,0.02075270318812379,0.016602162550499035,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,76
+CAND_0178,JOB_004,Data Engineering,Machine Learning Engineering,0,0.0,0.00963328300685979,0.007706626405487832,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,77
+CAND_0494,JOB_004,Web Development,Machine Learning Engineering,0,0.0,0.0095788318337846,0.007663065467027681,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,78
+CAND_0442,JOB_004,Web Development,Machine Learning Engineering,0,0.0,0.009452122121045674,0.007561697696836539,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,79
+CAND_0536,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.0,0.009335904692319041,0.0074687237538552335,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,80
+CAND_0118,JOB_004,Data Engineering,Machine Learning Engineering,0,0.0,0.009209016433916173,0.007367213147132939,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,81
+CAND_0413,JOB_004,Web Development,Machine Learning Engineering,0,0.0,0.009071364930006268,0.007257091944005015,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,82
+CAND_0438,JOB_004,Web Development,Machine Learning Engineering,0,0.0,0.009007261480586792,0.007205809184469433,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,83
+CAND_0495,JOB_004,Web Development,Machine Learning Engineering,0,0.0,0.008905562915072572,0.007124450332058058,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,84
+CAND_0401,JOB_004,Web Development,Machine Learning Engineering,0,0.0,0.008832331690407827,0.007065865352326262,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,85
+CAND_0474,JOB_004,Web Development,Machine Learning Engineering,0,0.0,0.008773431097430756,0.007018744877944605,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,86
+CAND_0562,JOB_004,Cybersecurity,Machine Learning Engineering,0,0.0,0.008753420827357892,0.007002736661886314,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,87
+CAND_0406,JOB_004,Web Development,Machine Learning Engineering,0,0.0,0.008583642944780827,0.006866914355824662,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,88
+CAND_0465,JOB_004,Web Development,Machine Learning Engineering,0,0.0,0.008421835632801262,0.00673746850624101,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,89
+CAND_0415,JOB_004,Web Development,Machine Learning Engineering,0,0.0,0.008065808930675555,0.0064526471445404444,,"Docker, MLOps, Machine Learning, PyTorch, Python, TensorFlow",0,90
+CAND_0465,JOB_005,Web Development,Web Development,1,1.0,0.22951874271213057,0.38361499416970446,"CSS, HTML, JavaScript, Node.js, React, TypeScript",,1,1
+CAND_0401,JOB_005,Web Development,Web Development,1,1.0,0.21707698547391113,0.37366158837912894,"CSS, HTML, JavaScript, Node.js, React, TypeScript",,1,2
+CAND_0415,JOB_005,Web Development,Web Development,1,1.0,0.17772392764187023,0.3421791421134962,"CSS, HTML, JavaScript, Node.js, React, TypeScript",,1,3
+CAND_0413,JOB_005,Web Development,Web Development,1,0.8332999999999999,0.19146762352257096,0.3198340988180568,"CSS, HTML, JavaScript, Node.js, React",TypeScript,1,4
+CAND_0474,JOB_005,Web Development,Web Development,1,0.8332999999999999,0.18931653817495817,0.31811323053996654,"HTML, JavaScript, Node.js, React, TypeScript",CSS,1,5
+CAND_0406,JOB_005,Web Development,Web Development,1,0.6667000000000001,0.15632692530981648,0.2584015402478532,"CSS, JavaScript, Node.js, TypeScript","HTML, React",1,6
+CAND_0494,JOB_005,Web Development,Web Development,1,0.6667000000000001,0.14762414992942022,0.2514393199435362,"HTML, Node.js, React, TypeScript","CSS, JavaScript",1,7
+CAND_0495,JOB_005,Web Development,Web Development,1,0.6667000000000001,0.13763082073043562,0.2434446565843485,"CSS, HTML, Node.js, React","JavaScript, TypeScript",1,8
+CAND_0438,JOB_005,Web Development,Web Development,1,0.5,0.1319831293153764,0.20558650345230112,"CSS, Node.js, React","HTML, JavaScript, TypeScript",1,9
+CAND_0442,JOB_005,Web Development,Web Development,1,0.5,0.12715421905676091,0.20172337524540873,"HTML, JavaScript, TypeScript","CSS, Node.js, React",1,10
+CAND_0111,JOB_005,Data Engineering,Web Development,0,0.0,0.021672041876589197,0.01733763350127136,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,11
+CAND_0016,JOB_005,Data Science,Web Development,0,0.0,0.02079885903808119,0.016639087230464953,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,12
+CAND_0596,JOB_005,Cybersecurity,Web Development,0,0.0,0.02054960302609677,0.016439682420877417,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,13
+CAND_0369,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.02008585072417086,0.016068680579336688,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,14
+CAND_0288,JOB_005,Software Engineering,Web Development,0,0.0,0.01947729981381191,0.01558183985104953,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,15
+CAND_0034,JOB_005,Data Science,Web Development,0,0.0,0.01926518409643491,0.015412147277147929,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,16
+CAND_0590,JOB_005,Cybersecurity,Web Development,0,0.0,0.018869281950171506,0.015095425560137205,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,17
+CAND_0154,JOB_005,Data Engineering,Web Development,0,0.0,0.018859750994228555,0.015087800795382845,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,18
+CAND_0089,JOB_005,Data Science,Web Development,0,0.0,0.018609244875688723,0.014887395900550979,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,19
+CAND_0185,JOB_005,Data Engineering,Web Development,0,0.0,0.018253490307658108,0.014602792246126487,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,20
+CAND_0317,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.018026673514049026,0.01442133881123922,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,21
+CAND_0183,JOB_005,Data Engineering,Web Development,0,0.0,0.017888947387184728,0.014311157909747782,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,22
+CAND_0529,JOB_005,Cybersecurity,Web Development,0,0.0,0.017353565683928273,0.013882852547142619,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,23
+CAND_0507,JOB_005,Cybersecurity,Web Development,0,0.0,0.01676659480075397,0.013413275840603176,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,24
+CAND_0209,JOB_005,Software Engineering,Web Development,0,0.0,0.015313006242235739,0.012250404993788593,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,25
+CAND_0210,JOB_005,Software Engineering,Web Development,0,0.0,0.014732209981445326,0.011785767985156261,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,26
+CAND_0235,JOB_005,Software Engineering,Web Development,0,0.0,0.01468827390718649,0.011750619125749193,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,27
+CAND_0229,JOB_005,Software Engineering,Web Development,0,0.0,0.014662642419845183,0.011730113935876148,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,28
+CAND_0212,JOB_005,Software Engineering,Web Development,0,0.0,0.014278011696263814,0.011422409357011052,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,29
+CAND_0236,JOB_005,Software Engineering,Web Development,0,0.0,0.013554635961867406,0.010843708769493926,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,30
+CAND_0249,JOB_005,Software Engineering,Web Development,0,0.0,0.013399502678084079,0.010719602142467264,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,31
+CAND_0133,JOB_005,Data Engineering,Web Development,0,0.0,0.004746653609198437,0.00379732288735875,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,32
+CAND_0245,JOB_005,Software Engineering,Web Development,0,0.0,0.004612621555236334,0.0036900972441890677,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,33
+CAND_0031,JOB_005,Data Science,Web Development,0,0.0,0.004479520108910824,0.0035836160871286593,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,34
+CAND_0011,JOB_005,Data Science,Web Development,0,0.0,0.004449345896341126,0.003559476717072901,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,35
+CAND_0576,JOB_005,Cybersecurity,Web Development,0,0.0,0.004425863444239913,0.0035406907553919304,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,36
+CAND_0178,JOB_005,Data Engineering,Web Development,0,0.0,0.004412986240949906,0.003530388992759925,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,37
+CAND_0077,JOB_005,Data Science,Web Development,0,0.0,0.0044026678091676555,0.0035221342473341247,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,38
+CAND_0313,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.004365973095119493,0.003492778476095594,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,39
+CAND_0091,JOB_005,Data Science,Web Development,0,0.0,0.004338410473091849,0.0034707283784734793,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,40
+CAND_0090,JOB_005,Data Science,Web Development,0,0.0,0.004310860976359029,0.003448688781087223,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,41
+CAND_0025,JOB_005,Data Science,Web Development,0,0.0,0.004308573913949777,0.003446859131159822,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,42
+CAND_0350,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.004289551333631822,0.0034316410669054578,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,43
+CAND_0040,JOB_005,Data Science,Web Development,0,0.0,0.004283028605454244,0.0034264228843633956,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,44
+CAND_0536,JOB_005,Cybersecurity,Web Development,0,0.0,0.0042767578742040424,0.003421406299363234,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,45
+CAND_0549,JOB_005,Cybersecurity,Web Development,0,0.0,0.004276436934877811,0.0034211495479022492,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,46
+CAND_0333,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.004265467311229716,0.003412373848983773,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,47
+CAND_0372,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.00426186145231719,0.0034094891618537525,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,48
+CAND_0056,JOB_005,Data Science,Web Development,0,0.0,0.004241114249691576,0.003392891399753261,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,49
+CAND_0073,JOB_005,Data Science,Web Development,0,0.0,0.004233320735638909,0.003386656588511127,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,50
+CAND_0560,JOB_005,Cybersecurity,Web Development,0,0.0,0.004228897919567364,0.003383118335653891,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,51
+CAND_0118,JOB_005,Data Engineering,Web Development,0,0.0,0.0042186306357463715,0.0033749045085970973,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,52
+CAND_0281,JOB_005,Software Engineering,Web Development,0,0.0,0.004201476710469598,0.0033611813683756785,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,53
+CAND_0083,JOB_005,Data Science,Web Development,0,0.0,0.004185761461201459,0.003348609168961167,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,54
+CAND_0189,JOB_005,Data Engineering,Web Development,0,0.0,0.004182194952591498,0.0033457559620731986,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,55
+CAND_0076,JOB_005,Data Science,Web Development,0,0.0,0.004180883326748369,0.003344706661398695,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,56
+CAND_0030,JOB_005,Data Science,Web Development,0,0.0,0.00417847252166012,0.0033427780173280967,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,57
+CAND_0119,JOB_005,Data Engineering,Web Development,0,0.0,0.004146769657702088,0.0033174157261616705,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,58
+CAND_0383,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.004139566602777063,0.003311653282221651,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,59
+CAND_0305,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.004131043654862451,0.0033048349238899606,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,60
+CAND_0071,JOB_005,Data Science,Web Development,0,0.0,0.0040832216950261865,0.0032665773560209494,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,61
+CAND_0538,JOB_005,Cybersecurity,Web Development,0,0.0,0.0040443639921322215,0.003235491193705777,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,62
+CAND_0136,JOB_005,Data Engineering,Web Development,0,0.0,0.004040969950857557,0.0032327759606860457,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,63
+CAND_0354,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.004019506315154968,0.0032156050521239747,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,64
+CAND_0361,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.004014518208881529,0.0032116145671052237,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,65
+CAND_0080,JOB_005,Data Science,Web Development,0,0.0,0.00401122792752415,0.0032089823420193204,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,66
+CAND_0562,JOB_005,Cybersecurity,Web Development,0,0.0,0.004009923267578403,0.003207938614062723,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,67
+CAND_0132,JOB_005,Data Engineering,Web Development,0,0.0,0.00400614805175884,0.0032049184414070717,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,68
+CAND_0159,JOB_005,Data Engineering,Web Development,0,0.0,0.003990859693201484,0.0031926877545611874,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,69
+CAND_0587,JOB_005,Cybersecurity,Web Development,0,0.0,0.0039395634704377696,0.0031516507763502156,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,70
+CAND_0585,JOB_005,Cybersecurity,Web Development,0,0.0,0.003928482206144391,0.0031427857649155132,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,71
+CAND_0599,JOB_005,Cybersecurity,Web Development,0,0.0,0.003912218948617792,0.003129775158894234,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,72
+CAND_0149,JOB_005,Data Engineering,Web Development,0,0.0,0.0039088509338550065,0.0031270807470840053,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,73
+CAND_0557,JOB_005,Cybersecurity,Web Development,0,0.0,0.0038997173914306618,0.0031197739131445298,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,74
+CAND_0365,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.003865656009437729,0.0030925248075501835,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,75
+CAND_0566,JOB_005,Cybersecurity,Web Development,0,0.0,0.0038522977138539167,0.0030818381710831337,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,76
+CAND_0164,JOB_005,Data Engineering,Web Development,0,0.0,0.0038406859255143266,0.0030725487404114613,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,77
+CAND_0357,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.0038253768192093502,0.0030603014553674803,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,78
+CAND_0301,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.0037985283042679193,0.0030388226434143358,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,79
+CAND_0524,JOB_005,Cybersecurity,Web Development,0,0.0,0.0037889642468702227,0.0030311713974961784,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,80
+CAND_0573,JOB_005,Cybersecurity,Web Development,0,0.0,0.0037655822826603885,0.003012465826128311,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,81
+CAND_0321,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.0037602669423495148,0.003008213553879612,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,82
+CAND_0023,JOB_005,Data Science,Web Development,0,0.0,0.003758103054157159,0.0030064824433257272,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,83
+CAND_0082,JOB_005,Data Science,Web Development,0,0.0,0.003756349897659058,0.003005079918127247,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,84
+CAND_0012,JOB_005,Data Science,Web Development,0,0.0,0.0037495309475463596,0.0029996247580370877,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,85
+CAND_0146,JOB_005,Data Engineering,Web Development,0,0.0,0.003731930078525516,0.002985544062820413,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,86
+CAND_0087,JOB_005,Data Science,Web Development,0,0.0,0.003730849346874967,0.002984679477499974,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,87
+CAND_0110,JOB_005,Data Engineering,Web Development,0,0.0,0.0037283720878509294,0.0029826976702807435,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,88
+CAND_0182,JOB_005,Data Engineering,Web Development,0,0.0,0.0036919379783616323,0.002953550382689306,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,89
+CAND_0400,JOB_005,Machine Learning Engineering,Web Development,0,0.0,0.0036900846907183755,0.0029520677525747005,,"CSS, HTML, JavaScript, Node.js, React, TypeScript",0,90
+CAND_0573,JOB_006,Cybersecurity,Cybersecurity,1,1.0,0.20679275873096795,0.36543420698477436,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",,1,1
+CAND_0507,JOB_006,Cybersecurity,Cybersecurity,1,1.0,0.1880415096255127,0.3504332077004102,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",,1,2
+CAND_0557,JOB_006,Cybersecurity,Cybersecurity,1,0.8571,0.20914230632301511,0.3387338450584121,"Incident Response, Linux, Network Security, Penetration Testing, Testing, Wireshark",SIEM,1,3
+CAND_0524,JOB_006,Cybersecurity,Cybersecurity,1,0.8571,0.20337360156917889,0.33411888125534317,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing",Wireshark,1,4
+CAND_0587,JOB_006,Cybersecurity,Cybersecurity,1,0.8571,0.1920310759356353,0.32504486074850825,"Incident Response, Linux, Network Security, Penetration Testing, Testing, Wireshark",SIEM,1,5
+CAND_0529,JOB_006,Cybersecurity,Cybersecurity,1,0.8571,0.1900455093525333,0.32345640748202664,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing",Wireshark,1,6
+CAND_0590,JOB_006,Cybersecurity,Cybersecurity,1,0.8571,0.18287321201834328,0.31771856961467465,"Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",Incident Response,1,7
+CAND_0599,JOB_006,Cybersecurity,Cybersecurity,1,0.8571,0.15703891906151846,0.2970511352492148,"Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",Incident Response,1,8
+CAND_0566,JOB_006,Cybersecurity,Cybersecurity,1,0.8571,0.1546336431657317,0.2951269145325854,"Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",Incident Response,1,9
+CAND_0538,JOB_006,Cybersecurity,Cybersecurity,1,0.8571,0.15022025124707325,0.2915962009976586,"Incident Response, Linux, Penetration Testing, SIEM, Testing, Wireshark",Network Security,1,10
+CAND_0585,JOB_006,Cybersecurity,Cybersecurity,1,0.7143,0.1771616059381655,0.2845892847505324,"Incident Response, Linux, Network Security, SIEM, Wireshark","Penetration Testing, Testing",1,11
+CAND_0560,JOB_006,Cybersecurity,Cybersecurity,1,0.7143,0.16072301315548337,0.2714384105243867,"Linux, Network Security, Penetration Testing, SIEM, Testing","Incident Response, Wireshark",1,12
+CAND_0576,JOB_006,Cybersecurity,Cybersecurity,1,0.5714,0.17104831743438625,0.25111865394750904,"Incident Response, Network Security, SIEM, Testing","Linux, Penetration Testing, Wireshark",1,13
+CAND_0596,JOB_006,Cybersecurity,Cybersecurity,1,0.5714,0.13245059883306168,0.22024047906644934,"Linux, Network Security, SIEM, Wireshark","Incident Response, Penetration Testing, Testing",1,14
+CAND_0562,JOB_006,Cybersecurity,Cybersecurity,1,0.5714,0.1255725090342001,0.21473800722736008,"Incident Response, Linux, Penetration Testing, Testing","Network Security, SIEM, Wireshark",1,15
+CAND_0536,JOB_006,Cybersecurity,Cybersecurity,1,0.4286,0.13581581678679797,0.19437265342943838,"Linux, Network Security, Wireshark","Incident Response, Penetration Testing, SIEM, Testing",1,16
+CAND_0549,JOB_006,Cybersecurity,Cybersecurity,1,0.4286,0.11131047773971016,0.17476838219176816,"Network Security, SIEM, Testing","Incident Response, Linux, Penetration Testing, Wireshark",1,17
+CAND_0245,JOB_006,Software Engineering,Cybersecurity,0,0.2857,0.04371377970351313,0.09211102376281051,"Linux, Testing","Incident Response, Network Security, Penetration Testing, SIEM, Wireshark",0,18
+CAND_0288,JOB_006,Software Engineering,Cybersecurity,0,0.2857,0.03163998726696785,0.0824519898135743,"Linux, Testing","Incident Response, Network Security, Penetration Testing, SIEM, Wireshark",0,19
+CAND_0118,JOB_006,Data Engineering,Cybersecurity,0,0.2857,0.02072709037768873,0.07372167230215099,"Linux, Testing","Incident Response, Network Security, Penetration Testing, SIEM, Wireshark",0,20
+CAND_0083,JOB_006,Data Science,Cybersecurity,0,0.2857,0.020565596658456805,0.07359247732676545,"Linux, Testing","Incident Response, Network Security, Penetration Testing, SIEM, Wireshark",0,21
+CAND_0354,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.2857,0.01974874736886457,0.07293899789509166,"Linux, Testing","Incident Response, Network Security, Penetration Testing, SIEM, Wireshark",0,22
+CAND_0361,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.2857,0.01972423966992856,0.07291939173594285,"Linux, Testing","Incident Response, Network Security, Penetration Testing, SIEM, Wireshark",0,23
+CAND_0110,JOB_006,Data Engineering,Cybersecurity,0,0.2857,0.018318338792622443,0.07179467103409795,"Linux, Testing","Incident Response, Network Security, Penetration Testing, SIEM, Wireshark",0,24
+CAND_0209,JOB_006,Software Engineering,Cybersecurity,0,0.1429,0.03211519923511848,0.054272159388094786,Testing,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Wireshark",0,25
+CAND_0031,JOB_006,Data Science,Cybersecurity,0,0.1429,0.026011115249972683,0.04938889219997815,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,26
+CAND_0077,JOB_006,Data Science,Cybersecurity,0,0.1429,0.025564858959735596,0.04903188716778848,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,27
+CAND_0090,JOB_006,Data Science,Cybersecurity,0,0.1429,0.025031766563483174,0.048605413250786544,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,28
+CAND_0350,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.1429,0.02490802840416327,0.04850642272333062,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,29
+CAND_0369,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.1429,0.024792920847622447,0.04841433667809796,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,30
+CAND_0189,JOB_006,Data Engineering,Cybersecurity,0,0.1429,0.02428464484249447,0.04800771587399558,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,31
+CAND_0119,JOB_006,Data Engineering,Cybersecurity,0,0.1429,0.024078941685520192,0.047843153348416156,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,32
+CAND_0494,JOB_006,Web Development,Cybersecurity,0,0.1429,0.024066540767635567,0.047833232614108455,Testing,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Wireshark",0,33
+CAND_0401,JOB_006,Web Development,Cybersecurity,0,0.1429,0.023494224117228533,0.04737537929378283,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,34
+CAND_0301,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.1429,0.022056817493921223,0.04622545399513698,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,35
+CAND_0087,JOB_006,Data Science,Cybersecurity,0,0.1429,0.020462117788578836,0.04494969423086307,Testing,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Wireshark",0,36
+CAND_0229,JOB_006,Software Engineering,Cybersecurity,0,0.1429,0.019287965451656477,0.044010372361325184,Testing,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Wireshark",0,37
+CAND_0133,JOB_006,Data Engineering,Cybersecurity,0,0.1429,0.01461052319664812,0.0402684185573185,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,38
+CAND_0025,JOB_006,Data Science,Cybersecurity,0,0.1429,0.013262084048485393,0.03918966723878832,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,39
+CAND_0040,JOB_006,Data Science,Cybersecurity,0,0.1429,0.013183453848544902,0.039126763078835926,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,40
+CAND_0413,JOB_006,Web Development,Cybersecurity,0,0.1429,0.012791136127066352,0.038812908901653086,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,41
+CAND_0305,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.1429,0.012715633815951918,0.03875250705276154,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,42
+CAND_0438,JOB_006,Web Development,Cybersecurity,0,0.1429,0.012700746648298192,0.038740597318638555,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,43
+CAND_0495,JOB_006,Web Development,Cybersecurity,0,0.1429,0.012557345935675902,0.038625876748540726,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,44
+CAND_0080,JOB_006,Data Science,Cybersecurity,0,0.1429,0.012346832844208983,0.03845746627536719,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,45
+CAND_0178,JOB_006,Data Engineering,Cybersecurity,0,0.1429,0.012162045351177903,0.038309636280942326,Testing,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Wireshark",0,46
+CAND_0406,JOB_006,Web Development,Cybersecurity,0,0.1429,0.012103420623025071,0.03826273649842006,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,47
+CAND_0149,JOB_006,Data Engineering,Cybersecurity,0,0.1429,0.012031709482793376,0.038205367586234704,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,48
+CAND_0317,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.1429,0.011795159057562097,0.03801612724604968,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,49
+CAND_0210,JOB_006,Software Engineering,Cybersecurity,0,0.1429,0.011633138343599898,0.03788651067487992,Testing,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Wireshark",0,50
+CAND_0235,JOB_006,Software Engineering,Cybersecurity,0,0.1429,0.011598444673690804,0.03785875573895264,Testing,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Wireshark",0,51
+CAND_0281,JOB_006,Software Engineering,Cybersecurity,0,0.1429,0.011579132021868693,0.03784330561749496,Testing,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Wireshark",0,52
+CAND_0383,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.1429,0.011408509795480144,0.03770680783638412,Testing,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Wireshark",0,53
+CAND_0415,JOB_006,Web Development,Cybersecurity,0,0.1429,0.011373245460108197,0.037678596368086556,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,54
+CAND_0182,JOB_006,Data Engineering,Cybersecurity,0,0.1429,0.011364036627595369,0.037671229302076295,Linux,"Incident Response, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,55
+CAND_0236,JOB_006,Software Engineering,Cybersecurity,0,0.1429,0.010703279110203672,0.03714262328816294,Testing,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Wireshark",0,56
+CAND_0249,JOB_006,Software Engineering,Cybersecurity,0,0.1429,0.010580779705550785,0.03704462376444063,Testing,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Wireshark",0,57
+CAND_0011,JOB_006,Data Science,Cybersecurity,0,0.0,0.01623750793870257,0.012990006350962056,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,58
+CAND_0016,JOB_006,Data Science,Cybersecurity,0,0.0,0.016135138541587234,0.012908110833269787,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,59
+CAND_0333,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.0,0.015566458742918707,0.012453166994334967,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,60
+CAND_0056,JOB_006,Data Science,Cybersecurity,0,0.0,0.015477584324235632,0.012382067459388506,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,61
+CAND_0030,JOB_006,Data Science,Cybersecurity,0,0.0,0.015248978686485316,0.012199182949188253,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,62
+CAND_0136,JOB_006,Data Engineering,Cybersecurity,0,0.0,0.014747174795078567,0.011797739836062854,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,63
+CAND_0089,JOB_006,Data Science,Cybersecurity,0,0.0,0.014436500755825147,0.011549200604660118,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,64
+CAND_0185,JOB_006,Data Engineering,Cybersecurity,0,0.0,0.014160516903467348,0.011328413522773879,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,65
+CAND_0365,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.0,0.014107381535150041,0.011285905228120034,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,66
+CAND_0082,JOB_006,Data Science,Cybersecurity,0,0.0,0.013708478213379886,0.010966782570703909,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,67
+CAND_0111,JOB_006,Data Engineering,Cybersecurity,0,0.0,0.0042420814599748715,0.0033936651679798975,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,68
+CAND_0313,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.0,0.004020223959302581,0.003216179167442065,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,69
+CAND_0091,JOB_006,Data Science,Cybersecurity,0,0.0,0.003994844070090574,0.003195875256072459,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,70
+CAND_0442,JOB_006,Web Development,Cybersecurity,0,0.0,0.003987096716923271,0.003189677373538617,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,71
+CAND_0372,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.0,0.003924357101739018,0.0031394856813912147,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,72
+CAND_0073,JOB_006,Data Science,Cybersecurity,0,0.0,0.0038980765749226814,0.003118461259938145,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,73
+CAND_0076,JOB_006,Data Science,Cybersecurity,0,0.0,0.0038497917772400865,0.0030798334217920693,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,74
+CAND_0034,JOB_006,Data Science,Cybersecurity,0,0.0,0.0037709635642025293,0.0030167708513620236,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,75
+CAND_0212,JOB_006,Software Engineering,Cybersecurity,0,0.0,0.0037669674991263396,0.003013573999301072,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,76
+CAND_0071,JOB_006,Data Science,Cybersecurity,0,0.0,0.0037598641429646956,0.0030078913143717564,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,77
+CAND_0474,JOB_006,Web Development,Cybersecurity,0,0.0,0.003700811085251706,0.0029606488682013647,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,78
+CAND_0154,JOB_006,Data Engineering,Cybersecurity,0,0.0,0.0036916041639243518,0.0029532833311394814,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,79
+CAND_0132,JOB_006,Data Engineering,Cybersecurity,0,0.0,0.003688894097904066,0.0029511152783232527,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,80
+CAND_0159,JOB_006,Data Engineering,Cybersecurity,0,0.0,0.003674816451516507,0.0029398531612132056,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,81
+CAND_0465,JOB_006,Web Development,Cybersecurity,0,0.0,0.0035525009909938158,0.0028420007927950526,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,82
+CAND_0164,JOB_006,Data Engineering,Cybersecurity,0,0.0,0.0035365352102533546,0.002829228168202684,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,83
+CAND_0357,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.0,0.003522438459169026,0.002817950767335221,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,84
+CAND_0183,JOB_006,Data Engineering,Cybersecurity,0,0.0,0.0035015792458216424,0.002801263396657314,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,85
+CAND_0321,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.0,0.003462484748681951,0.002769987798945561,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,86
+CAND_0023,JOB_006,Data Science,Cybersecurity,0,0.0,0.0034604922226249566,0.0027683937780999656,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,87
+CAND_0012,JOB_006,Data Science,Cybersecurity,0,0.0,0.0034525989563066292,0.0027620791650453036,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,88
+CAND_0146,JOB_006,Data Engineering,Cybersecurity,0,0.0,0.00343639193125161,0.002749113545001288,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,89
+CAND_0400,JOB_006,Machine Learning Engineering,Cybersecurity,0,0.0,0.0033978603537582375,0.00271828828300659,,"Incident Response, Linux, Network Security, Penetration Testing, SIEM, Testing, Wireshark",0,90

@@ -1,0 +1,101 @@
+skill_a,skill_b,actual_label,sequence_similarity,trigram_jaccard,sequence_prediction,trigram_prediction
+Python,Python3,1,0.9230769230769231,0.8,1,1
+Python,Py,1,0.5,0.0,0,0
+Scikit-learn,sklearn,1,0.7368421052631579,0.25,0,0
+Scikit-learn,scikit learn,1,0.9166666666666666,0.5384615384615384,1,1
+JavaScript,Javascript,1,1.0,1.0,1,1
+Node.js,Nodejs,1,0.9230769230769231,0.2857142857142857,1,0
+PostgreSQL,Postgres,1,0.8888888888888888,0.75,1,1
+Apache Spark,PySpark,1,0.631578947368421,0.25,0,0
+Apache Kafka,Kafka,1,0.5882352941176471,0.3,0,0
+Kubernetes,K8s,1,0.3076923076923077,0.0,0,0
+AWS,Amazon Web Services,1,0.2727272727272727,0.0,0,0
+REST API,RESTful API,1,0.8421052631578947,0.36363636363636365,1,0
+C++,cpp,1,0.3333333333333333,0.0,0,0
+TensorFlow,tensorflow,1,1.0,1.0,1,1
+PyTorch,pytorch,1,1.0,1.0,1,1
+NumPy,numpy,1,1.0,1.0,1,1
+Pandas,pandas,1,1.0,1.0,1,1
+Machine Learning,machine learning,1,1.0,1.0,1,1
+Deep Learning,deep learning,1,1.0,1.0,1,1
+Data Visualization,data visualization,1,1.0,1.0,1,1
+Penetration Testing,pentesting,1,0.6896551724137931,0.3157894736842105,0,0
+Firewalls,firewall,1,0.9411764705882353,0.8571428571428571,1,1
+MongoDB,Mongo DB,1,0.9333333333333333,0.375,1,0
+HTML,HTML5,1,0.8888888888888888,0.6666666666666666,1,1
+CSS,CSS3,1,0.8571428571428571,0.5,1,1
+TypeScript,typescript,1,1.0,1.0,1,1
+ETL,Extract Transform Load,1,0.24,0.0,0,0
+Airflow,Apache Airflow,1,0.6666666666666666,0.4166666666666667,0,0
+SIEM,Security Information and Event Management,1,0.17777777777777778,0.0,0,0
+MLOps,Machine Learning Operations,1,0.3125,0.0,0,0
+Incident Response,incident response,1,1.0,1.0,1,1
+System Design,system design,1,1.0,1.0,1,1
+Data Structures,data structures,1,1.0,1.0,1,1
+Data Warehousing,data warehouse,1,0.8666666666666667,0.7333333333333333,1,1
+Statistics,statistical analysis,1,0.6666666666666666,0.3684210526315789,0,0
+Model Deployment,model serving,1,0.5517241379310345,0.19047619047619047,0,0
+Git,version control,1,0.2222222222222222,0.0,0,0
+Wireshark,wireshark,1,1.0,1.0,1,1
+Linux,linux,1,1.0,1.0,1,1
+Cryptography,cryptography,1,1.0,1.0,1,1
+React,ReactJS,1,0.8333333333333334,0.6,1,1
+Java,java,1,1.0,1.0,1,1
+SQL,Structured Query Language,1,0.21428571428571427,0.0,0,0
+Algorithms,algorithm design,1,0.7692307692307693,0.4666666666666667,1,0
+Matplotlib,matplotlib,1,1.0,1.0,1,1
+Network Security,network security,1,1.0,1.0,1,1
+Testing,software testing,1,0.6086956521739131,0.35714285714285715,0,0
+Docker,docker,1,1.0,1.0,1,1
+MySQL,mysql,1,1.0,1.0,1,1
+REST API,rest api,1,1.0,1.0,1,1
+Java,JavaScript,0,0.5714285714285714,0.25,0,0
+SQL,MySQL,0,0.75,0.3333333333333333,1,0
+Python,PyTorch,0,0.6153846153846154,0.125,0,0
+Pandas,NumPy,0,0.18181818181818182,0.0,0,0
+TensorFlow,PyTorch,0,0.35294117647058826,0.0,0,0
+HTML,CSS,0,0.0,0.0,0,0
+React,Node.js,0,0.16666666666666666,0.0,0,0
+AWS,Azure,0,0.25,0.0,0,0
+Docker,Kubernetes,0,0.375,0.0,0,0
+Kafka,Airflow,0,0.3333333333333333,0.0,0,0
+Linux,Windows,0,0.3333333333333333,0.0,0,0
+Git,GitHub,0,0.6666666666666666,0.25,0,0
+MongoDB,PostgreSQL,0,0.23529411764705882,0.0,0,0
+C++,C#,0,0.4,0.0,0,0
+Machine Learning,Deep Learning,0,0.6896551724137931,0.3888888888888889,0,0
+Data Science,Data Engineering,0,0.5714285714285714,0.14285714285714285,0,0
+REST API,GraphQL,0,0.4,0.0,0,0
+Matplotlib,Seaborn,0,0.23529411764705882,0.0,0,0
+Statistics,Mathematics,0,0.5714285714285714,0.23076923076923078,0,0
+Cybersecurity,Software Engineering,0,0.18181818181818182,0.0,0,0
+ETL,ELT,0,0.6666666666666666,0.0,0,0
+Java,Java EE,0,0.7272727272727273,0.4,0,0
+SQL,NoSQL,0,0.75,0.3333333333333333,1,0
+Python,Jython,0,0.8333333333333334,0.6,1,1
+Spark,Sparkling,0,0.7142857142857143,0.42857142857142855,0,0
+Node.js,Next.js,0,0.7142857142857143,0.1111111111111111,0,0
+React,Angular,0,0.16666666666666666,0.0,0,0
+CSS,SCSS,0,0.8571428571428571,0.5,1,1
+AWS,GCP,0,0.0,0.0,0,0
+MySQL,PostgreSQL,0,0.4,0.1,0,0
+Kubernetes,Docker,0,0.375,0.0,0,0
+Pandas,Spark,0,0.36363636363636365,0.0,0,0
+NumPy,SciPy,0,0.4,0.0,0,0
+PyTorch,Python,0,0.6153846153846154,0.125,0,0
+Kafka,RabbitMQ,0,0.15384615384615385,0.0,0,0
+Airflow,Prefect,0,0.2857142857142857,0.0,0,0
+Linux,Unix,0,0.4444444444444444,0.0,0,0
+Wireshark,Nmap,0,0.15384615384615385,0.0,0,0
+SIEM,SOAR,0,0.25,0.0,0,0
+Firewall,VPN,0,0.0,0.0,0,0
+Cryptography,Cybersecurity,0,0.24,0.0,0,0
+C++,Java,0,0.0,0.0,0,0
+TypeScript,JavaScript,0,0.6,0.3333333333333333,0,0
+HTML,XML,0,0.5714285714285714,0.0,0,0
+Data Warehouse,Data Lake,0,0.6086956521739131,0.1875,0,0
+MLOps,DevOps,0,0.5454545454545454,0.16666666666666666,0,0
+Model Deployment,Model Training,0,0.4666666666666667,0.18181818181818182,0,0
+Penetration Testing,Incident Response,0,0.3333333333333333,0.0,0,0
+REST,RESTful unrelated,0,0.38095238095238093,0.13333333333333333,0,0
+Postgres,Progress,0,0.75,0.2,1,0

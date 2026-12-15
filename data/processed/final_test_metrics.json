@@ -1,0 +1,17 @@
+{
+    "model": "Hybrid Skill Matching + TF-IDF",
+    "configuration": {
+        "skill_weight": 0.2,
+        "tfidf_weight": 0.8,
+        "decision_threshold": 0.1418,
+        "selection_metric": "validation average precision"
+    },
+    "test_metrics": {
+        "roc_auc": 1.0,
+        "average_precision": 1.0,
+        "accuracy": 0.9981,
+        "precision": 1.0,
+        "recall": 0.9889,
+        "f1_score": 0.9944
+    }
+}

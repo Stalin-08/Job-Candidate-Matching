@@ -1,0 +1,3 @@
+experiment,accuracy,precision,recall,macro_f1,best_epoch,best_validation_loss,training_time_seconds
+Scaled numeric features,1.0,1.0,1.0,1.0,56,0.002586929127573967,45.53381371498108
+Unscaled numeric features,1.0,1.0,1.0,1.0,64,0.002512143924832344,51.340845823287964

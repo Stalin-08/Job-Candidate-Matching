@@ -1,0 +1,56 @@
+[
+    {
+        "representation": "TF-IDF",
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "macro_f1": 1.0,
+        "best_epoch": 100,
+        "best_validation_loss": 0.002926223911345005,
+        "training_time_seconds": 1.5580933094024658,
+        "confusion_matrix": [
+            [
+                21,
+                0,
+                0
+            ],
+            [
+                0,
+                21,
+                0
+            ],
+            [
+                0,
+                0,
+                18
+            ]
+        ]
+    },
+    {
+        "representation": "Word2Vec",
+        "accuracy": 1.0,
+        "precision_macro": 1.0,
+        "recall_macro": 1.0,
+        "macro_f1": 1.0,
+        "best_epoch": 100,
+        "best_validation_loss": 0.003934582695364952,
+        "training_time_seconds": 1.3455042839050293,
+        "confusion_matrix": [
+            [
+                21,
+                0,
+                0
+            ],
+            [
+                0,
+                21,
+                0
+            ],
+            [
+                0,
+                0,
+                18
+            ]
+        ]
+    }
+]

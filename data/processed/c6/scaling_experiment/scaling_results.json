@@ -1,0 +1,42 @@
+[
+    {
+        "experiment": "Scaled numeric features",
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "macro_f1": 1.0,
+        "best_epoch": 56,
+        "best_validation_loss": 0.002586929127573967,
+        "training_time_seconds": 45.53381371498108,
+        "confusion_matrix": [
+            [
+                450,
+                0
+            ],
+            [
+                0,
+                90
+            ]
+        ]
+    },
+    {
+        "experiment": "Unscaled numeric features",
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "macro_f1": 1.0,
+        "best_epoch": 64,
+        "best_validation_loss": 0.002512143924832344,
+        "training_time_seconds": 51.340845823287964,
+        "confusion_matrix": [
+            [
+                450,
+                0
+            ],
+            [
+                0,
+                90
+            ]
+        ]
+    }
+]
